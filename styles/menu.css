@@ -179,6 +179,51 @@ main h2 {
 
 
 /* ==============================
+   MENU TABLE FORMATTING
+   ============================== */
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.menu-table caption {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.menu-table th,
+.menu-table td {
+    padding: 12px 5px;
+    vertical-align: top;
+    border-bottom: 1px solid rgba(122, 42, 33, 0.25);
+}
+
+.menu-table th {
+    text-align: left;
+}
+
+.menu-table td,
+.menu-table thead th:last-child {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.menu-table td {
+    font-weight: bold;
+}
+
+.menu-table small {
+    font-size: 0.9rem;
+    font-weight: normal;
+}
+
+.menu-table tbody tr:last-child th,
+.menu-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ==============================
    RESTAURANT FOOTER
    ============================== */
 
