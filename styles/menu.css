@@ -993,3 +993,18 @@ main > section > h2 {
 #to-go-orders a {
     color: #a61022;
 }
+
+
+
+
+
+
+
+
+
+
+/* Temporary Wood Texture Test */
+
+body > nav li:nth-child(n) a {
+    background-image: url("../Images/wood-panel-4.png");
+}
