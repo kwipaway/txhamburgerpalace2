@@ -687,7 +687,7 @@ body > nav::after {
     display: none;
 
     background-repeat: repeat-x;
-    background-position: center;
+    background-position: left center;
     background-size: 100% 100%;
 }
 
