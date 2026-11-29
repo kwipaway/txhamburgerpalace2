@@ -917,3 +917,61 @@ main .menu-page-title {
         font-size: 1rem;
     }
 }
+
+
+/* ==============================
+   WESTERN MENU PANEL REFINEMENT
+   ============================== */
+
+
+/* Crimson Category Button Borders */
+
+.category-nav a {
+    border: 1px solid #a61022;
+}
+
+
+/* Crimson Menu Panel Borders */
+
+main > section {
+    border: 1px solid #a61022;
+    border-top: 4px solid #a61022;
+}
+
+
+/* Decorative Category Headings */
+
+main > section > h2 {
+    position: relative;
+    border-bottom: 1px solid #a61022;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+
+/* Texas Star Divider */
+
+main > section > h2::after {
+    content: "◆ ★ ◆" / "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+
+    transform: translate(-50%, 50%);
+
+    background-color: #ead2b0;
+    color: #a61022;
+
+    font-family: Georgia, serif;
+    font-size: 1rem;
+    line-height: 1;
+    padding: 0 15px;
+}
+
+
+/* Crimson Return and Telephone Links */
+
+.menu-return a,
+#to-go-orders a {
+    color: #a61022;
+}
