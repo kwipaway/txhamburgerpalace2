@@ -759,3 +759,90 @@ body > nav a:focus {
         letter-spacing: 1px;
     }
 }
+
+
+/* ==============================
+   WESTERN BRANDED HEADER
+   ============================== */
+
+.brand-header {
+    background-color: #ead2b0;
+    background-image: url("../Images/canvas-texture.png");
+    background-repeat: repeat;
+
+    box-sizing: border-box;
+    height: 246px;
+    padding: 10px 20px;
+
+    display: grid;
+    grid-template-columns: 1fr 2.6fr 1fr;
+    grid-template-rows: minmax(0, 1fr);
+
+    align-items: center;
+    justify-items: center;
+    gap: 30px;
+
+    border-bottom: none;
+    isolation: isolate;
+}
+
+
+/* General Header Image Styling */
+
+.brand-header img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+
+/* Left and Right Illustrations */
+
+.brand-header .header-left,
+.brand-header .header-right {
+    height: 82%;
+}
+
+
+/* Center Restaurant Title */
+
+.brand-header .header-title {
+    height: 100%;
+}
+
+
+/* Tablet Header */
+
+@media screen and (max-width: 768px) {
+
+    .brand-header {
+        height: 210px;
+        padding: 10px;
+        gap: 15px;
+    }
+
+}
+
+
+/* Smartphone Header */
+
+@media screen and (max-width: 480px) {
+
+    .brand-header {
+        height: 180px;
+        grid-template-columns: 1fr;
+        padding: 10px;
+        gap: 0;
+    }
+
+    .brand-header .header-left,
+    .brand-header .header-right {
+        display: none;
+    }
+
+}
