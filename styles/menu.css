@@ -499,3 +499,96 @@ main h3 {
         font-size: 1.3rem;
     }
 }
+
+/* ==============================
+   SMARTPHONE LAYOUT
+   ============================== */
+
+@media screen and (max-width: 480px) {
+
+    /* Restaurant Header */
+
+    header {
+        padding: 20px 15px;
+    }
+
+    header p {
+        font-size: 2.4rem;
+        line-height: 1.2;
+    }
+
+
+    /* Main Website Navigation */
+
+    body > nav li {
+        width: 50%;
+    }
+
+    body > nav a {
+        box-sizing: border-box;
+        text-align: center;
+        font-size: 1.5rem;
+        padding: 10px;
+        min-height: 44px;
+        border-right: none;
+    }
+
+
+    /* Main Content */
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    main h1 {
+        font-size: 2.5rem;
+    }
+
+    main > p {
+        margin-bottom: 20px;
+    }
+
+
+    /* Category Navigation */
+
+    .category-nav ul {
+        gap: 8px;
+    }
+
+    .category-nav li {
+        width: calc(50% - 4px);
+    }
+
+    .category-nav a {
+        box-sizing: border-box;
+        font-size: 1.3rem;
+        padding: 10px 8px;
+        min-height: 44px;
+        height: 100%;
+    }
+
+
+    /* Menu Panels */
+
+    main section {
+        padding: 12px;
+        margin: 20px 0;
+    }
+
+    main h2 {
+        font-size: 2rem;
+    }
+
+
+    /* Menu Tables */
+
+    .menu-table th,
+    .menu-table td {
+        padding: 10px 4px;
+    }
+
+    .menu-table small {
+        font-size: 0.875rem;
+    }
+}
