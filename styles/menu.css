@@ -599,8 +599,8 @@ main h3 {
 
 body > nav {
     background: #af8050;
-    border-top: 3px solid #7a2a21;
-    border-bottom: 3px solid #7a2a21;
+    border-top: 5px solid #a61022;
+    border-bottom: 10px solid #a61022;
 
     display: grid;
     grid-template-columns: 1fr;
