@@ -768,7 +768,9 @@ body > nav a:focus {
 .brand-header {
     background-color: #ead2b0;
     background-image: url("../Images/Canvas-Texture.png");
-    background-repeat: repeat;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
 
     box-sizing: border-box;
     height: 246px;
