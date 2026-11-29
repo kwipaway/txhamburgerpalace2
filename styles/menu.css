@@ -648,6 +648,10 @@ body > nav a {
 
     border: none;
     text-align: center;
+
+    font-size: clamp(1.5rem, 2.6vw, 3rem);
+    letter-spacing: 1.5px;
+    line-height: 1.2;
 }
 
 
@@ -751,5 +755,7 @@ body > nav a:focus {
     body > nav a {
         min-height: 56px;
         padding: 10px 8px;
+        font-size: 1.75rem;
+        letter-spacing: 1px;
     }
 }
