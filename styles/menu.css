@@ -848,3 +848,72 @@ body > nav a:focus {
     }
 
 }
+
+
+/* ==============================
+   WESTERN MENU TITLE
+   ============================== */
+
+.menu-hero {
+    text-align: center;
+    margin: 30px auto;
+}
+
+.menu-title-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+main .menu-page-title {
+    font-family: "Smokum", Georgia, serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: normal;
+    color: #a61022;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.menu-ornament {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    max-width: 220px;
+}
+
+.orn-line {
+    height: 2px;
+    flex: 1;
+    background-color: #a61022;
+}
+
+.orn-star {
+    color: #a61022;
+    font-size: 1.5rem;
+}
+
+.menu-intro {
+    max-width: 750px;
+    margin: 20px auto 30px;
+    text-align: center;
+}
+
+
+/* Responsive Menu Title */
+
+@media screen and (max-width: 480px) {
+
+    .menu-title-wrap {
+        gap: 10px;
+    }
+
+    .menu-ornament {
+        gap: 5px;
+    }
+
+    .orn-star {
+        font-size: 1rem;
+    }
+}
