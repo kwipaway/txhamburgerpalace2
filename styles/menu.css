@@ -271,3 +271,16 @@ footer p {
         font-size: 1.5rem;
     }
 }
+/* ==============================
+   WESTERN TYPOGRAPHY
+   ============================== */
+
+header p,
+body > nav a,
+main h1,
+main h2,
+main h3,
+.category-nav a {
+    font-family: "Smokum", Georgia, "Times New Roman", serif;
+    font-weight: 400;
+}
