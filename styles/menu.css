@@ -271,6 +271,7 @@ footer p {
         font-size: 1.5rem;
     }
 }
+
 /* ==============================
    WESTERN TYPOGRAPHY
    ============================== */
@@ -283,4 +284,73 @@ main h3,
 .category-nav a {
     font-family: "Smokum", Georgia, "Times New Roman", serif;
     font-weight: 400;
+    letter-spacing: 1px;
+}
+
+/* Restaurant Title */
+
+header p {
+    font-size: 4rem;
+}
+
+/* Main Navigation Buttons */
+
+body > nav a {
+    font-size: 1.75rem;
+    padding: 12px 30px;
+}
+
+/* Main Page Heading */
+
+main h1 {
+    font-size: 3.5rem;
+}
+
+/* Menu Category Headings */
+
+main h2 {
+    font-size: 2.5rem;
+}
+
+/* Menu Subheadings */
+
+main h3 {
+    font-size: 1.75rem;
+}
+
+/* Category Navigation Buttons */
+
+.category-nav a {
+    font-size: 1.5rem;
+}
+
+
+/* Responsive Western Typography */
+
+@media screen and (max-width: 600px) {
+
+    header p {
+        font-size: 2.75rem;
+    }
+
+    body > nav a {
+        font-size: 1.4rem;
+        padding: 10px 15px;
+    }
+
+    main h1 {
+        font-size: 2.75rem;
+    }
+
+    main h2 {
+        font-size: 2rem;
+    }
+
+    main h3 {
+        font-size: 1.5rem;
+    }
+
+    .category-nav a {
+        font-size: 1.3rem;
+    }
 }
