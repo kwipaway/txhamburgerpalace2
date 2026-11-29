@@ -592,3 +592,164 @@ main h3 {
         font-size: 0.875rem;
     }
 }
+
+/* ==============================
+   CUSTOM WOOD PANEL NAVIGATION
+   ============================== */
+
+body > nav {
+    background: #af8050;
+    border-top: 3px solid #7a2a21;
+    border-bottom: 3px solid #7a2a21;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 0;
+}
+
+
+/* Four Equal Navigation Panels */
+
+body > nav ul {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    gap: 0;
+}
+
+body > nav li {
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Individual Wooden Buttons */
+
+body > nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+    min-height: 76px;
+    height: 100%;
+    padding: 10px 8px;
+
+    background-color: #af8050;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: none;
+    text-align: center;
+}
+
+
+/* Home Panel */
+
+body > nav li:nth-child(1) a {
+    background-image: url("../Images/wood-panel-1.png");
+}
+
+
+/* Menu Panel */
+
+body > nav li:nth-child(2) a {
+    background-image: url("../Images/wood-panel-2.png");
+}
+
+
+/* About Us Panel */
+
+body > nav li:nth-child(3) a {
+    background-image: url("../Images/wood-panel-3.png");
+}
+
+
+/* Contact Us Panel */
+
+body > nav li:nth-child(4) a {
+    background-image: url("../Images/wood-panel-4.png");
+}
+
+
+/* Decorative Side Panels */
+
+body > nav::before,
+body > nav::after {
+    content: "";
+    display: none;
+
+    background-repeat: repeat-x;
+    background-position: center;
+    background-size: 100% 100%;
+}
+
+body > nav::before {
+    background-image: url("../Images/wood-panel-4.png");
+}
+
+body > nav::after {
+    background-image: url("../Images/wood-panel-1.png");
+}
+
+
+/* Darkened Wood During Ember Effect */
+
+body > nav a:hover,
+body > nav a:focus {
+    box-shadow: inset 0 0 0 1000px
+                rgba(47, 27, 18, 0.75);
+}
+
+
+/* Tablet and Smaller Desktop Layout */
+
+@media screen and (min-width: 768px) {
+
+    body > nav {
+        grid-template-columns: 1fr 4fr 1fr;
+    }
+
+    body > nav::before,
+    body > nav::after {
+        display: block;
+        background-size: 100% 100%;
+    }
+}
+
+
+/* Wide Desktop Layout */
+
+@media screen and (min-width: 1100px) {
+
+    body > nav {
+        grid-template-columns: 2fr 4fr 2fr;
+    }
+
+    body > nav::before,
+    body > nav::after {
+        background-size: 50% 100%;
+    }
+}
+
+
+/* Smartphone Layout */
+
+@media screen and (max-width: 480px) {
+
+    body > nav ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    body > nav a {
+        min-height: 56px;
+        padding: 10px 8px;
+    }
+}
