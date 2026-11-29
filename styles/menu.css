@@ -930,7 +930,6 @@ main .menu-page-title {
     border: 1px solid #a61022;
 }
 
-
 /* Crimson Menu Panel Borders */
 
 main > section {
@@ -938,34 +937,53 @@ main > section {
     border-top: 4px solid #a61022;
 }
 
+/* Decorative Category Headings */
+
 
 /* Decorative Category Headings */
 
 main > section > h2 {
     position: relative;
     border-bottom: 1px solid #a61022;
-    padding-bottom: 15px;
-    margin-bottom: 25px;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
 }
 
 
 /* Texas Star Divider */
 
-main > section > h2::after {
-    content: "◆ ★ ◆" / "";
+.section-divider {
     position: absolute;
     left: 50%;
     bottom: 0;
 
     transform: translate(-50%, 50%);
 
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
     background-color: #ead2b0;
     color: #a61022;
 
     font-family: Georgia, serif;
-    font-size: 1rem;
+    font-weight: normal;
     line-height: 1;
-    padding: 0 15px;
+    padding: 0 20px;
+}
+
+
+/* Decorative Diamonds */
+
+.section-divider .diamond {
+    font-size: 0.9rem;
+}
+
+
+/* Center Texas Star */
+
+.section-divider .star {
+    font-size: 2rem;
 }
 
 
