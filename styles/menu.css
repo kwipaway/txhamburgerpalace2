@@ -8,7 +8,7 @@
    ============================== */
 
 body {
-    background-color: #f4e7d3;
+    background-color: #fbf8f3;
     background-image: url("../Images/western-scrollwork-faint.png");
     background-repeat: repeat;
     background-size: 1000px 1000px;
@@ -27,8 +27,8 @@ body {
 .site-header {
     background-color: #efd3ac;
     background-image:
-        linear-gradient(rgba(239, 211, 172, 0.5),
-                        rgba(239, 211, 172, 0.5)),
+        linear-gradient(rgba(239, 211, 172, 0.65),
+                        rgba(239, 211, 172, 0.65)),
         url("../Images/Canvas Texture.png");
     background-repeat: no-repeat;
     background-position: center;
@@ -47,13 +47,13 @@ body {
 .horizontal-logo {
     display: block;
     flex: 0 0 auto;
-    width: min(29vw, 385px);
+    width: min(27vw, 350px);
     height: auto;
 }
 
 .western-scene {
     flex: 0 0 auto;
-    width: min(21vw, 275px);
+    width: min(19vw, 240px);
     min-width: 0;
     padding: 0;
     border: none;
@@ -131,7 +131,7 @@ body {
 
 /* Single Solid Wood Accent */
 .wood-accent {
-    height: clamp(16px, 1.8vw, 28px);
+    height: clamp(12px, 1.25vw, 20px);
     background: #926644
         url("../Images/wood-accent-bar.png")
         no-repeat center / cover;
@@ -866,4 +866,107 @@ main > section > h2 {
 .menu-return a,
 #to-go-orders a {
     color: #a61022;
+}
+
+/* ==============================
+   COMPACT STICKY HEADER AND MENU LAYOUT
+   ============================== */
+
+/* Keep main navigation visible during scrolling. */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 6px rgba(47, 27, 18, 0.16);
+}
+
+/* Full-width photo; constrain the content below separately. */
+main {
+    width: 100%;
+    max-width: none;
+    margin: 0 auto 30px;
+}
+
+main .menu-hero {
+    box-sizing: border-box;
+    min-height: clamp(180px, 20vw, 300px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    margin: 0;
+    background:
+        linear-gradient(rgba(25, 15, 10, 0.48),
+                        rgba(25, 15, 10, 0.58)),
+        url("../Images/menu-hero-restaurant.jpg") center 53% / cover no-repeat;
+    background-color: #4a2a1b;
+    border-bottom: 3px solid #a61022;
+}
+
+.menu-hero .menu-title-wrap {
+    width: min(100%, 800px);
+}
+
+main .menu-hero .menu-page-title,
+.menu-hero .orn-star {
+    color: #fff0d5;
+    text-shadow: 0 2px 5px #1e100b;
+}
+
+.menu-hero .orn-line {
+    background-color: #fff0d5;
+}
+
+main > .menu-intro {
+    box-sizing: border-box;
+    width: 92%;
+    margin: 22px auto 20px;
+}
+
+/* Wider menu panels, with room for future two-column food layouts. */
+main > section {
+    box-sizing: border-box;
+    width: 88%;
+    max-width: 1440px;
+    margin: 25px auto;
+}
+
+/* Preserve approved gilded plaque artwork and proportions. */
+main .category-nav {
+    width: 94%;
+    max-width: 1600px;
+    margin: 20px auto 28px;
+}
+
+@media screen and (min-width: 1440px) {
+    main .category-nav ul {
+        grid-template-columns: repeat(8, minmax(0, 184px));
+        max-width: 1600px;
+        gap: 14px;
+    }
+
+    .category-nav li a {
+        font-size: 1.4rem;
+        padding: 0 14%;
+    }
+}
+
+/* Give the tall wrapped navigation room on smaller screens. */
+@media screen and (max-width: 600px) {
+    main > section {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    main .menu-hero {
+        min-height: 160px;
+        padding: 18px 12px;
+    }
+}
+
+/* On short landscape screens, do not let a sticky header obscure content. */
+@media screen and (max-height: 420px) {
+    .site-header {
+        position: static;
+    }
 }
