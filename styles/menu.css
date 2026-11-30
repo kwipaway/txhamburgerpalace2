@@ -1044,25 +1044,88 @@ body > nav ul {
 }
 
 
-/* Independent Navigation Buttons */
+/* Western Plaque Navigation Buttons */
 
 body > nav li:nth-child(n) a {
-    background-image: none;
-    background-color: #ead2b0;
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+    background: transparent;
 
     color: #2f1b12;
+    font-family: "Smokum", Georgia, serif;
     font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+    font-weight: normal;
     letter-spacing: 1px;
+    line-height: 1.2;
 
-    min-height: 44px;
+    min-height: 48px;
     height: auto;
-    padding: 8px 12px;
+    padding: 8px 16px;
 
-    border: 1px solid #a61022;
-    border-radius: 5px;
+    border: none;
+    border-radius: 0;
 
+    text-align: center;
+    text-decoration: none;
     text-shadow: none;
-    box-shadow: 0 2px 4px rgba(47, 27, 18, 0.3);
+    box-shadow: none;
+}
+
+
+/* Decorative Western Plaque Layers */
+
+body > nav li:nth-child(n) a::before,
+body > nav li:nth-child(n) a::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+
+    clip-path: polygon(
+        12px 0,
+        calc(100% - 12px) 0,
+        calc(100% - 12px) 6px,
+        calc(100% - 6px) 6px,
+        calc(100% - 6px) 12px,
+        100% 12px,
+        100% calc(100% - 12px),
+        calc(100% - 6px) calc(100% - 12px),
+        calc(100% - 6px) calc(100% - 6px),
+        calc(100% - 12px) calc(100% - 6px),
+        calc(100% - 12px) 100%,
+        12px 100%,
+        12px calc(100% - 6px),
+        6px calc(100% - 6px),
+        6px calc(100% - 12px),
+        0 calc(100% - 12px),
+        0 12px,
+        6px 12px,
+        6px 6px,
+        12px 6px
+    );
+}
+
+
+/* Outer Crimson Plaque */
+
+body > nav li:nth-child(n) a::before {
+    inset: 0;
+    background-color: #a61022;
+    z-index: -2;
+}
+
+
+/* Inner Parchment Plaque */
+
+body > nav li:nth-child(n) a::after {
+    inset: 2px;
+    background-color: #f1debf;
+    z-index: -1;
 }
 
 
@@ -1070,14 +1133,19 @@ body > nav li:nth-child(n) a {
 
 body > nav li:nth-child(n) a:hover,
 body > nav li:nth-child(n) a:focus {
-    background-color: #4a2a1b;
+    background-color: transparent;
     color: #ffe0a3;
 
     text-shadow:
         0 0 4px #ff6a00,
         0 0 8px #b33a2b;
 
-    box-shadow: 0 2px 4px rgba(47, 27, 18, 0.3);
+    box-shadow: none;
+}
+
+body > nav li:nth-child(n) a:hover::after,
+body > nav li:nth-child(n) a:focus::after {
+    background-color: #4a2a1b;
 }
 
 
