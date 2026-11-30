@@ -257,39 +257,66 @@ main h2 {
 
 
 
-/* Western Gilded Category Buttons */
+
+/* Western Gilded Category Buttons - V2 */
+
+
+/* Category Button Grid */
+
+main .category-nav ul {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 184px));
+
+    justify-content: center;
+    gap: 16px;
+
+    max-width: 784px;
+    margin: 0 auto;
+    padding: 0;
+
+    list-style: none;
+}
+
+main .category-nav li {
+    width: auto;
+    min-width: 0;
+}
+
+
+/* Individual Category Buttons */
 
 .category-nav li a {
-    position: relative;
-
     display: flex;
     align-items: center;
     justify-content: center;
 
     box-sizing: border-box;
 
-    background-color: transparent;
-    background-image: url("../Images/western-plaque.svg");
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: 100% 100%;
+    width: 100%;
+    height: auto;
+    min-width: 0;
+    min-height: 0;
 
-    color: #2f1b12;
-    font-family: "Smokum", Georgia, serif;
-    font-size: 1.4rem;
-    font-weight: normal;
-    letter-spacing: 1px;
-    line-height: 1.1;
+    aspect-ratio: 300 / 146;
+    padding: 0 17%;
 
-    min-height: 48px;
-    min-width: 100px;
-    padding: 10px 22px;
+    background: transparent
+        url("../Images/western-plaque-v2.svg")
+        no-repeat center / contain;
 
     border: none;
     border-radius: 0;
 
-    text-decoration: none;
+    color: #2f1b12;
+    font-family: "Smokum", Georgia, serif;
+    font-size: 1.25rem;
+    font-weight: normal;
+    line-height: 1;
+    letter-spacing: 0;
+
     text-align: center;
+    text-decoration: none;
+    text-shadow: none;
 
     transition:
         color 0.3s ease,
@@ -301,13 +328,16 @@ main h2 {
 
 .category-nav li a:hover,
 .category-nav li a:focus {
-    background-image: url("../Images/western-plaque-ember.svg");
+    background-color: transparent;
+    background-image:
+        url("../Images/western-plaque-v2-ember.svg");
 
-    color: #ffe0a3;
+    color: #fff0c9;
 
     text-shadow:
-        0 0 4px #ff6a00,
-        0 0 8px #b33a2b;
+        0 0 2px #ffbd55,
+        0 0 5px #ff6a00,
+        0 0 10px #ef3000;
 }
 
 
@@ -319,13 +349,35 @@ main h2 {
 }
 
 
-/* Smartphone Category Button Typography */
+/* Tablet Category Layout */
+
+@media screen and (max-width: 850px) {
+
+    main .category-nav ul {
+        grid-template-columns:
+            repeat(2, minmax(0, 184px));
+
+        gap: 12px;
+    }
+}
+
+
+/* Smartphone Category Typography */
 
 @media screen and (max-width: 480px) {
 
     .category-nav li a {
-        font-size: 1.2rem;
-        padding: 10px 20px;
+        font-size: 1.05rem;
+    }
+}
+
+
+/* Narrow Smartphone Typography */
+
+@media screen and (max-width: 360px) {
+
+    .category-nav li a {
+        font-size: 1rem;
     }
 }
 
@@ -1050,28 +1102,25 @@ main > section > h2 {
 
 
 
-/* ==============================
-   INDEPENDENT NAVIGATION BUTTONS
-   DESIGN PREVIEW
-   ============================== */
 
-/* Continuous Wooden Background */
+/* ==============================
+   GILDED MAIN NAVIGATION - V2
+   ============================== */
 
 body > nav {
     display: block;
 
-    background-color: #af8050;
-    background-image: url("../Images/wood-panel-4.png");
-    background-repeat: repeat-x;
-    background-position: left center;
-    background-size: 6.25% 100%;
+    background: #af8050
+        url("../Images/wood-panel-4.png")
+        repeat-x left center / 6.25% 100%;
 
     border-top: 5px solid #a61022;
     border-bottom: 10px solid #a61022;
+    padding: 0;
 }
 
 
-/* Remove Previous Decorative Side Panels */
+/* Hide Previous Decorative Side Panels */
 
 body > nav::before,
 body > nav::after {
@@ -1079,61 +1128,68 @@ body > nav::after {
 }
 
 
-/* Navigation Button Layout */
+/* Main Navigation Layout */
 
 body > nav ul {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 220px));
 
+    justify-content: center;
     align-items: center;
-    gap: 30px;
+    gap: 24px;
 
-    box-sizing: border-box;
     width: 100%;
-    max-width: 840px;
-    min-height: 76px;
+    max-width: 984px;
+    box-sizing: border-box;
 
     margin: 0 auto;
-    padding: 8px 16px;
+    padding: 10px 16px;
+}
+
+body > nav li {
+    min-width: 0;
+    width: auto;
 }
 
 
-
-/* Western Gilded Main Navigation Buttons */
+/* Gilded Main Navigation Buttons */
 
 body > nav li:nth-child(n) a {
-    position: relative;
-
     display: flex;
     align-items: center;
     justify-content: center;
 
     box-sizing: border-box;
 
-    background-color: transparent;
-    background-image: url("../Images/western-plaque.svg");
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: 100% 100%;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 300 / 146;
+
+    padding: 0 17%;
+
+    background: transparent
+        url("../Images/western-plaque-v2.svg")
+        no-repeat center / contain;
+
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
 
     color: #2f1b12;
     font-family: "Smokum", Georgia, serif;
     font-size: 1.75rem;
     font-weight: normal;
-    letter-spacing: 1px;
-    line-height: 1.1;
-
-    min-height: 60px;
-    height: auto;
-    padding: 14px 26px;
-
-    border: none;
-    border-radius: 0;
+    line-height: 1;
+    letter-spacing: 0;
 
     text-align: center;
     text-decoration: none;
     text-shadow: none;
-    box-shadow: none;
+
+    transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease;
 }
 
 
@@ -1142,17 +1198,18 @@ body > nav li:nth-child(n) a {
 body > nav li:nth-child(n) a:hover,
 body > nav li:nth-child(n) a:focus {
     background-color: transparent;
-    background-image: url("../Images/western-plaque-ember.svg");
+    background-image:
+        url("../Images/western-plaque-v2-ember.svg");
 
-    color: #ffe0a3;
+    color: #fff0c9;
 
     text-shadow:
-        0 0 4px #ff6a00,
-        0 0 8px #b33a2b;
+        0 0 2px #ffbd55,
+        0 0 5px #ff6a00,
+        0 0 10px #ef3000;
 
     box-shadow: none;
 }
-
 
 
 /* Accessible Keyboard Focus */
@@ -1163,16 +1220,33 @@ body > nav li:nth-child(n) a:focus-visible {
 }
 
 
+/* Smaller Desktop Layout */
+
+@media screen and (max-width: 1000px) {
+
+    body > nav li:nth-child(n) a {
+        font-size: 1.4rem;
+    }
+}
+
+
 /* Tablet Layout */
 
-@media screen and (max-width: 1099px) {
+@media screen and (max-width: 850px) {
 
     body > nav {
         background-size: 12.5% 100%;
     }
 
     body > nav ul {
-        gap: 16px;
+        grid-template-columns:
+            repeat(2, minmax(0, 220px));
+
+        gap: 12px;
+    }
+
+    body > nav li:nth-child(n) a {
+        font-size: 1.75rem;
     }
 }
 
@@ -1182,16 +1256,32 @@ body > nav li:nth-child(n) a:focus-visible {
 @media screen and (max-width: 480px) {
 
     body > nav ul {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-        min-height: 112px;
+        padding: 8px 12px;
     }
 
     body > nav li:nth-child(n) a {
-    font-size: 1.25rem;
-    padding: 14px 22px;
+        font-size: 1.25rem;
     }
 }
 
+
+/* Narrow Smartphone Layout */
+
+@media screen and (max-width: 360px) {
+
+    body > nav li:nth-child(n) a {
+        font-size: 1.1rem;
+    }
+}
+
+
+/* Accessibility - Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    body > nav li:nth-child(n) a {
+        transition: none;
+    }
+}
 
 
