@@ -203,6 +203,18 @@ main h2 {
     text-align: left;
 }
 
+/* Western Table Column Headings */
+
+.menu-table thead th {
+    font-family: "Smokum", Georgia, serif;
+    font-size: 1.75rem;
+    font-weight: normal;
+    letter-spacing: 1px;
+    color: #a61022;
+
+    border-bottom: 1px solid #a61022;
+}
+
 .menu-table td,
 .menu-table thead th:last-child {
     text-align: right;
