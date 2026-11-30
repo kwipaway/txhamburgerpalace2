@@ -1000,17 +1000,3 @@ main > section > h2 {
 
 
 
-
-/* Temporary Wood Rendering Test */
-
-body > nav li {
-    background-image: url("../Images/wood-panel-2.png");
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
-body > nav li:nth-child(n) a {
-    background-image: none;
-    background-color: transparent;
-}
