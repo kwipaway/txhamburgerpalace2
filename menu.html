@@ -124,6 +124,7 @@
 
 
 
+
 <!-- Burgers Section -->
 
 <section id="burgers">
@@ -137,106 +138,215 @@
         </span>
     </h2>
 
-    <p>
+    <p class="category-description">
         All burgers include lettuce, tomato, pickles,
         onion, mustard, and mayonnaise.
     </p>
 
-    <table class="menu-table">
+    <ul class="food-menu-grid">
 
-        <caption>Burger menu and prices</caption>
+        <!-- Hamburger -->
 
-        <thead>
-            <tr>
-                <th scope="col">Menu Item</th>
-                <th scope="col">Price</th>
-            </tr>
-        </thead>
+        <li class="food-menu-item">
 
-        <tbody>
-            <tr>
-                <th scope="row">Hamburger</th>
-                <td>$8.25</td>
-            </tr>
+            <img src="Images/hamburger.png"
+                alt="Illustrative hamburger"
+                loading="lazy">
 
-            <tr>
-                <th scope="row">Cheeseburger</th>
-                <td>$8.50</td>
-            </tr>
+            <div class="food-item-details">
+                <p class="food-item-name">Hamburger</p>
+                <p class="food-item-price">$8.25</p>
+            </div>
 
-            <tr>
-                <th scope="row">
-                    Bacon Cheeseburger
-                    <br>
-                    <small>With bacon and cheese</small>
-                </th>
-                <td>$9.85</td>
-            </tr>
+        </li>
 
-            <tr>
-                <th scope="row">
-                    Jalapeño Cheeseburger
-                    <br>
-                    <small>With jalapeños and cheese</small>
-                </th>
-                <td>$9.10</td>
-            </tr>
 
-            <tr>
-                <th scope="row">
-                    Chili Burger
-                    <br>
-                    <small>With chili</small>
-                </th>
-                <td>$8.95</td>
-            </tr>
+        <!-- Cheeseburger -->
 
-            <tr>
-                <th scope="row">Swiss Burger</th>
-                <td>$8.50</td>
-            </tr>
+        <li class="food-menu-item">
 
-            <tr>
-                <th scope="row">
-                    Mushroom Swiss Burger
-                    <br>
-                    <small>With mushrooms and Swiss cheese</small>
-                </th>
-                <td>$9.50</td>
-            </tr>
+            <img src="Images/cheeseburger.png"
+                alt="Illustrative cheeseburger"
+                loading="lazy">
 
-            <tr>
-                <th scope="row">Hickory Burger</th>
-                <td>$8.50</td>
-            </tr>
+            <div class="food-item-details">
+                <p class="food-item-name">Cheeseburger</p>
+                <p class="food-item-price">$8.50</p>
+            </div>
 
-            <tr>
-                <th scope="row">
-                    California Burger
-                    <br>
-                    <small>With guacamole, bacon, and cheese</small>
-                </th>
-                <td>$10.95</td>
-            </tr>
+        </li>
 
-            <tr>
-                <th scope="row">
-                    John's Own Burger
-                    <br>
-                    <small>Double meat with cheese and grilled onions</small>
-                </th>
-                <td>$10.95</td>
-            </tr>
 
-            <tr>
-                <th scope="row">Blackened Burger</th>
-                <td>$8.50</td>
-            </tr>
-        </tbody>
+        <!-- Bacon Cheeseburger -->
 
-    </table>
+        <li class="food-menu-item">
+
+            <img src="Images/bacon-cheeseburger.png"
+                alt="Illustrative bacon cheeseburger"
+                loading="lazy">
+
+            <div class="food-item-details">
+                <p class="food-item-name">Bacon Cheeseburger</p>
+                <p class="food-item-price">$9.85</p>
+                <p class="food-item-description">
+                    With bacon and cheese
+                </p>
+            </div>
+
+        </li>
+
+
+        <!-- Jalapeno Cheeseburger -->
+
+        <li class="food-menu-item">
+
+            <img src="Images/jalapeno-cheeseburger.png"
+                alt="Illustrative jalapeño cheeseburger"
+                loading="lazy">
+
+            <div class="food-item-details">
+                <p class="food-item-name">Jalapeño Cheeseburger</p>
+                <p class="food-item-price">$9.10</p>
+                <p class="food-item-description">
+                    With jalapeños and cheese
+                </p>
+            </div>
+
+        </li>
+
+
+        <!-- Chili Burger -->
+
+        <li class="food-menu-item">
+
+            <img src="Images/chili-burger.png"
+                alt="Illustrative chili burger"
+                loading="lazy">
+
+            <div class="food-item-details">
+                <p class="food-item-name">Chili Burger</p>
+                <p class="food-item-price">$8.95</p>
+                <p class="food-item-description">
+                    With chili
+                </p>
+            </div>
+
+        </li>
+
+
+        <!-- Swiss Burger -->
+
+        <li class="food-menu-item">
+
+            <img src="Images/swiss-burger.png"
+                alt="Illustrative Swiss cheese burger"
+                loading="lazy">
+
+            <div class="food-item-details">
+                <p class="food-item-name">Swiss Burger</p>
+                <p class="food-item-price">$8.50</p>
+            </div>
+
+        </li>
+
+
+        <!-- Mushroom Swiss Burger -->
+
+        <li class="food-menu-item">
+
+            <img src="Images/mushroom-swiss-burger.png"
+                alt="Illustrative mushroom Swiss burger"
+                loading="lazy">
+
+            <div class="food-item-details">
+                <p class="food-item-name">Mushroom Swiss Burger</p>
+                <p class="food-item-price">$9.50</p>
+                <p class="food-item-description">
+                    With mushrooms and Swiss cheese
+                </p>
+            </div>
+
+        </li>
+
+
+        <!-- Hickory Burger -->
+
+        <li class="food-menu-item">
+
+            <img src="Images/hickory-burger.png"
+                alt="Illustrative hickory burger"
+                loading="lazy">
+
+            <div class="food-item-details">
+                <p class="food-item-name">Hickory Burger</p>
+                <p class="food-item-price">$8.50</p>
+            </div>
+
+        </li>
+
+
+        <!-- California Burger -->
+
+        <li class="food-menu-item">
+
+            <img src="Images/california-burger.png"
+                alt="Illustrative California burger"
+                loading="lazy">
+
+            <div class="food-item-details">
+                <p class="food-item-name">California Burger</p>
+                <p class="food-item-price">$10.95</p>
+                <p class="food-item-description">
+                    With guacamole, bacon, and cheese
+                </p>
+            </div>
+
+        </li>
+
+
+        <!-- John's Own Burger -->
+
+        <li class="food-menu-item">
+
+            <img src="Images/johns-own-burger.png"
+                alt="Illustrative double-patty John's Own Burger"
+                loading="lazy">
+
+            <div class="food-item-details">
+                <p class="food-item-name">John's Own Burger</p>
+                <p class="food-item-price">$10.95</p>
+                <p class="food-item-description">
+                    Double meat with cheese and grilled onions
+                </p>
+            </div>
+
+        </li>
+
+
+        <!-- Blackened Burger -->
+
+        <li class="food-menu-item">
+
+            <img src="Images/blackened-burger.png"
+                alt="Illustrative blackened burger"
+                loading="lazy">
+
+            <div class="food-item-details">
+                <p class="food-item-name">Blackened Burger</p>
+                <p class="food-item-price">$8.50</p>
+            </div>
+
+        </li>
+
+    </ul>
+
+    <p class="food-image-note">
+        Food imagery is AI-generated for illustrative purposes.
+        Actual ingredients and presentation may vary.
+    </p>
 
 </section>
+
 
 
 <!-- Patty Options Section -->

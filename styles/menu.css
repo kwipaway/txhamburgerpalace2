@@ -1121,3 +1121,236 @@ main .category-nav {
         position: static;
     }
 }
+
+
+/* ==============================
+   INDIVIDUAL FOOD MENU LAYOUT
+   ============================== */
+
+
+/* Centered Category Heading */
+
+main > #burgers > h2 {
+    text-align: center;
+}
+
+
+/* Category Description */
+
+.category-description {
+    text-align: center;
+    margin: 0 auto 30px;
+}
+
+
+/* Two-Column Food Menu Grid */
+
+.food-menu-grid {
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    column-gap: 60px;
+    row-gap: 0;
+
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Decorative Vertical Column Divider */
+
+.food-menu-grid::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+    left: 50%;
+
+    width: 1px;
+
+    background-color: #a61022;
+
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+
+/* Individual Food Menu Items */
+
+.food-menu-item {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 20px;
+
+    min-width: 0;
+
+    padding: 22px 0;
+
+    border-bottom:
+        1px solid rgba(122, 42, 33, 0.25);
+}
+
+
+/* Individual Food Images */
+
+.food-menu-item img {
+    display: block;
+
+    flex: 0 0 auto;
+
+    width: clamp(110px, 13vw, 180px);
+    aspect-ratio: 4 / 3;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 6px;
+
+    box-shadow:
+        0 2px 5px rgba(47, 27, 18, 0.18);
+}
+
+
+/* Food Item Information */
+
+.food-item-details {
+    flex: 1;
+    min-width: 0;
+
+    padding-top: 2px;
+}
+
+
+/* Food Item Name */
+
+.food-item-name {
+    color: #2f1b12;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.15rem;
+    font-weight: bold;
+    line-height: 1.3;
+
+    margin: 0 0 5px;
+}
+
+
+/* Food Item Price */
+
+.food-item-price {
+    color: #a61022;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    margin: 0 0 6px;
+}
+
+
+/* Food Item Description */
+
+.food-item-description {
+    color: #4a2a1b;
+
+    font-size: 0.95rem;
+    line-height: 1.5;
+
+    margin: 0;
+}
+
+
+/* Food Imagery Disclosure */
+
+.food-image-note {
+    color: #6b5140;
+
+    font-size: 0.85rem;
+    font-style: italic;
+    text-align: center;
+
+    margin: 25px 0 0;
+}
+
+
+/* ==============================
+   RESPONSIVE FOOD MENU LAYOUT
+   ============================== */
+
+
+/* Smaller Desktop and Tablet */
+
+@media screen and (max-width: 1100px) {
+
+    .food-menu-grid {
+        column-gap: 36px;
+    }
+
+    .food-menu-item {
+        gap: 14px;
+    }
+
+    .food-menu-item img {
+        width: clamp(110px, 13vw, 150px);
+    }
+
+}
+
+
+/* Single-Column Tablet and Mobile */
+
+@media screen and (max-width: 800px) {
+
+    .food-menu-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .food-menu-grid::before {
+        display: none;
+    }
+
+    .food-menu-item img {
+        width: clamp(110px, 25vw, 160px);
+    }
+
+}
+
+
+/* Smartphone Menu Items */
+
+@media screen and (max-width: 480px) {
+
+    .food-menu-item {
+        gap: 12px;
+        padding: 16px 0;
+    }
+
+    .food-menu-item img {
+        width: clamp(85px, 28vw, 120px);
+    }
+
+    .food-item-name {
+        font-size: 1rem;
+    }
+
+    .food-item-price {
+        font-size: 0.95rem;
+    }
+
+    .food-item-description {
+        font-size: 0.875rem;
+    }
+
+    .food-image-note {
+        font-size: 0.8rem;
+    }
+
+}
