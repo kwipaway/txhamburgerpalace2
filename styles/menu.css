@@ -996,7 +996,127 @@ main > section > h2 {
 
 
 
+/* ==============================
+   INDEPENDENT NAVIGATION BUTTONS
+   DESIGN PREVIEW
+   ============================== */
 
+/* Continuous Wooden Background */
+
+body > nav {
+    display: block;
+
+    background-color: #af8050;
+    background-image: url("../Images/wood-panel-4.png");
+    background-repeat: repeat-x;
+    background-position: left center;
+    background-size: 6.25% 100%;
+
+    border-top: 5px solid #a61022;
+    border-bottom: 10px solid #a61022;
+}
+
+
+/* Remove Previous Decorative Side Panels */
+
+body > nav::before,
+body > nav::after {
+    display: none;
+}
+
+
+/* Navigation Button Layout */
+
+body > nav ul {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    align-items: center;
+    gap: 24px;
+
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 760px;
+    min-height: 76px;
+
+    margin: 0 auto;
+    padding: 8px 16px;
+}
+
+
+/* Independent Navigation Buttons */
+
+body > nav li:nth-child(n) a {
+    background-image: none;
+    background-color: #ead2b0;
+
+    color: #2f1b12;
+    font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+    letter-spacing: 1px;
+
+    min-height: 44px;
+    height: auto;
+    padding: 8px 12px;
+
+    border: 1px solid #a61022;
+    border-radius: 5px;
+
+    text-shadow: none;
+    box-shadow: 0 2px 4px rgba(47, 27, 18, 0.3);
+}
+
+
+/* Burning Ember Hover Effect */
+
+body > nav li:nth-child(n) a:hover,
+body > nav li:nth-child(n) a:focus {
+    background-color: #4a2a1b;
+    color: #ffe0a3;
+
+    text-shadow:
+        0 0 4px #ff6a00,
+        0 0 8px #b33a2b;
+
+    box-shadow: 0 2px 4px rgba(47, 27, 18, 0.3);
+}
+
+
+/* Accessible Keyboard Focus */
+
+body > nav li:nth-child(n) a:focus-visible {
+    outline: 2px solid #f4e7d3;
+    outline-offset: 2px;
+}
+
+
+/* Tablet Layout */
+
+@media screen and (max-width: 1099px) {
+
+    body > nav {
+        background-size: 12.5% 100%;
+    }
+
+    body > nav ul {
+        gap: 16px;
+    }
+}
+
+
+/* Smartphone Layout */
+
+@media screen and (max-width: 480px) {
+
+    body > nav ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        min-height: 112px;
+    }
+
+    body > nav li:nth-child(n) a {
+        font-size: 1.5rem;
+    }
+}
 
 
 
