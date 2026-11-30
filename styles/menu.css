@@ -21,112 +21,176 @@ body {
 
 
 /* ==============================
-   RESTAURANT HEADER
+   HORIZONTAL WESTERN HEADER
    ============================== */
 
-header {
-    background-color: #ead2b0;
-    color: #4a2a1b;
-    text-align: center;
-    padding: 30px 20px;
-    border-bottom: 3px solid #7a2a21;
-}
-
-header p {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 2.5rem;
-    font-weight: bold;
-    margin: 0;
-    text-shadow: 1px 1px 1px #f4e7d3;
-}
-
-
-/* ==============================
-   WOODEN NAVIGATION BAR
-   ============================== */
-
-/* Wooden Navigation Bar */
-
-body > nav {
-    background-color: #af8050;
-
+.site-header {
+    background-color: #efd3ac;
     background-image:
-        /* Vertical wood grain */
-        repeating-linear-gradient(
-            90deg,
-            transparent 0px,
-            transparent 5px,
-            rgba(74, 42, 27, 0.10) 6px,
-            transparent 9px
-        ),
-
-        /* Individual wooden planks */
-        repeating-linear-gradient(
-            90deg,
-            #67442b 0px,
-            #94683f 2px,
-            #af8050 5px,
-            #c49a67 40px,
-            #af8050 75px,
-            #94683f 88px,
-            #67442b 90px
-        );
-
-    border-top: 3px solid #7a2a21;
-    border-bottom: 3px solid #7a2a21;
+        linear-gradient(rgba(239, 211, 172, 0.5),
+                        rgba(239, 211, 172, 0.5)),
+        url("../Images/Canvas Texture.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
 }
 
-body > nav ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 5px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+/* Logo, Western Scene, and Main Navigation */
+.header-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr)
+                           minmax(0, 1fr)
+                           minmax(0, 1.3fr);
+    align-items: center;
+    gap: clamp(12px, 1.5vw, 28px);
+    box-sizing: border-box;
+    padding: 10px clamp(16px, 2.5vw, 40px);
 }
 
-
-/* Woodburnt Navigation Text */
-
-body > nav a {
+.horizontal-logo {
     display: block;
-    color: #2f1b12;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 1.15rem;
-    font-weight: bold;
+    width: 100%;
+    max-height: 144px;
+    object-fit: contain;
+    object-position: left center;
+}
+
+.western-scene {
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 0 14px;
+    border-left: 1px solid #4a2a1b;
+    border-right: 1px solid #4a2a1b;
+}
+
+.western-scene img {
+    display: block;
+    width: 100%;
+    max-height: 112px;
+    object-fit: contain;
+}
+
+/* Text-Only Main Navigation */
+.main-nav ul {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-nav li {
+    min-width: 0;
+}
+
+.main-nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 4px 2px;
+    box-sizing: border-box;
+    font-family: "Smokum", Georgia, serif;
+    font-weight: normal;
+    font-size: clamp(1.25rem, 2.1vw, 2rem);
+    line-height: 1.05;
+    text-align: center;
     text-decoration: none;
-    padding: 15px 25px;
-
-    border-right: 1px solid rgba(74, 42, 27, 0.3);
-
-    text-shadow:
-        0 1px 1px #f4e7d3,
-        0 -1px 1px #4a2a1b;
-
-    transition: color 0.3s ease,
-                text-shadow 0.3s ease;
+    color: #2f1b12;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
 }
 
-body > nav li:last-child a {
-    border-right: none;
+.main-nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-color: #a61022;
+    text-underline-offset: 5px;
 }
-
 
 /* Burning Ember Hover Effect */
-
-body > nav a:hover,
-body > nav a:focus {
-    color: #ffe0a3;
-
+.main-nav a:hover,
+.main-nav a:focus-visible {
+    color: #fff0c9;
     text-shadow:
-        0 0 2px #ffbc42,
-        0 0 4px #ff6a00,
-        0 0 8px #ff4500,
-        0 0 14px #d82000,
-        0 0 20px #8b0000,
-        1px 1px 2px #2f1b12,
-        -1px -1px 2px #2f1b12;
-        background-color: #4a2a1b;
+        -1px 0 #542009,
+        1px 0 #542009,
+        0 -1px #542009,
+        0 1px #542009,
+        0 0 3px #ffbd55,
+        0 0 6px #ff6a00,
+        0 0 12px #ef3000;
+}
+
+.main-nav a:focus-visible {
+    outline: 2px solid #a61022;
+    outline-offset: 3px;
+}
+
+/* Single Solid Wood Accent */
+.wood-accent {
+    height: clamp(24px, 3.2vw, 52px);
+    background: #926644
+        url("../Images/wood-accent-bar.png")
+        no-repeat center / cover;
+    border-top: 5px solid #a61022;
+    border-bottom: 6px solid #a61022;
+}
+
+/* Tablet Header */
+@media screen and (max-width: 1100px) {
+    .header-content {
+        grid-template-columns: minmax(0, 1.45fr)
+                               minmax(0, 1fr);
+        gap: 12px 20px;
+    }
+
+    .western-scene {
+        border-right: none;
+    }
+
+    .main-nav {
+        grid-column: 1 / -1;
+        width: 100%;
+        max-width: 640px;
+        justify-self: center;
+    }
+
+    .main-nav a {
+        font-size: 1.65rem;
+    }
+}
+
+/* Smartphone Header */
+@media screen and (max-width: 600px) {
+    .header-content {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 8px 12px;
+        gap: 6px;
+    }
+
+    .horizontal-logo {
+        max-height: 110px;
+        object-position: center;
+    }
+
+    .western-scene {
+        display: none;
+    }
+
+    .main-nav ul {
+        gap: 4px;
+    }
+
+    .main-nav a {
+        font-size: clamp(1.05rem, 4vw, 1.5rem);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .main-nav a {
+        transition: none;
+    }
 }
 
 
@@ -485,8 +549,7 @@ body:has(> #show-drinks:target) main > #drinks {
         animation: none;
     }
 
-    .category-nav a,
-    body > nav a {
+    .category-nav a {
         transition: none;
     }
 }
@@ -514,15 +577,6 @@ footer p {
 
 @media screen and (max-width: 600px) {
 
-    header p {
-        font-size: 1.8rem;
-    }
-
-    body > nav a {
-        font-size: 1rem;
-        padding: 12px 15px;
-    }
-
     main {
         width: 92%;
     }
@@ -544,8 +598,6 @@ footer p {
    WESTERN TYPOGRAPHY
    ============================== */
 
-header p,
-body > nav a,
 main h1,
 main h2,
 main h3,
@@ -553,19 +605,6 @@ main h3,
     font-family: "Smokum", Georgia, "Times New Roman", serif;
     font-weight: 400;
     letter-spacing: 1px;
-}
-
-/* Restaurant Title */
-
-header p {
-    font-size: 4rem;
-}
-
-/* Main Navigation Buttons */
-
-body > nav a {
-    font-size: 1.75rem;
-    padding: 12px 30px;
 }
 
 /* Main Page Heading */
@@ -597,15 +636,6 @@ main h3 {
 
 @media screen and (max-width: 600px) {
 
-    header p {
-        font-size: 2.75rem;
-    }
-
-    body > nav a {
-        font-size: 1.4rem;
-        padding: 10px 15px;
-    }
-
     main h1 {
         font-size: 2.75rem;
     }
@@ -629,32 +659,6 @@ main h3 {
 
 @media screen and (max-width: 480px) {
 
-    /* Restaurant Header */
-
-    header {
-        padding: 20px 15px;
-    }
-
-    header p {
-        font-size: 2.4rem;
-        line-height: 1.2;
-    }
-
-
-    /* Main Website Navigation */
-
-    body > nav li {
-        width: 50%;
-    }
-
-    body > nav a {
-        box-sizing: border-box;
-        text-align: center;
-        font-size: 1.5rem;
-        padding: 10px;
-        min-height: 44px;
-        border-right: none;
-    }
 
 
     /* Main Content */
@@ -715,263 +719,6 @@ main h3 {
         font-size: 0.875rem;
     }
 }
-
-/* ==============================
-   CUSTOM WOOD PANEL NAVIGATION
-   ============================== */
-
-body > nav {
-    background: #af8050;
-    border-top: 5px solid #a61022;
-    border-bottom: 10px solid #a61022;
-
-    display: grid;
-    grid-template-columns: 1fr;
-    padding: 0;
-}
-
-
-/* Four Equal Navigation Panels */
-
-body > nav ul {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: 0;
-    gap: 0;
-}
-
-body > nav li {
-    width: auto;
-    min-width: 0;
-    margin: 0;
-    padding: 0;
-}
-
-
-/* Individual Wooden Buttons */
-
-body > nav a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    box-sizing: border-box;
-    min-height: 76px;
-    height: 100%;
-    padding: 10px 8px;
-
-    background-color: #af8050;
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    border: none;
-    text-align: center;
-
-    font-size: clamp(1.5rem, 2.6vw, 3rem);
-    letter-spacing: 1.5px;
-    line-height: 1.2;
-}
-
-
-/* Home Panel */
-
-body > nav li:nth-child(1) a {
-    background-image: url("../Images/wood-panel-1.png");
-}
-
-
-/* Menu Panel */
-
-body > nav li:nth-child(2) a {
-    background-image: url("../Images/wood-panel-2.png");
-}
-
-
-/* About Us Panel */
-
-body > nav li:nth-child(3) a {
-    background-image: url("../Images/wood-panel-3.png");
-}
-
-
-/* Contact Us Panel */
-
-body > nav li:nth-child(4) a {
-    background-image: url("../Images/wood-panel-4.png");
-}
-
-
-/* Decorative Side Panels */
-
-body > nav::before,
-body > nav::after {
-    content: "";
-    display: none;
-
-    background-repeat: repeat-x;
-    background-position: left center;
-    background-size: 100% 100%;
-}
-
-body > nav::before {
-    background-image: url("../Images/wood-panel-4.png");
-}
-
-body > nav::after {
-    background-image: url("../Images/wood-panel-1.png");
-}
-
-
-/* Darkened Wood During Ember Effect */
-
-body > nav a:hover,
-body > nav a:focus {
-    box-shadow: inset 0 0 0 1000px
-                rgba(47, 27, 18, 0.75);
-}
-
-
-/* Tablet and Smaller Desktop Layout */
-
-@media screen and (min-width: 768px) {
-
-    body > nav {
-        grid-template-columns: 1fr 4fr 1fr;
-    }
-
-    body > nav::before,
-    body > nav::after {
-        display: block;
-        background-size: 100% 100%;
-    }
-}
-
-
-/* Wide Desktop Layout */
-
-@media screen and (min-width: 1100px) {
-
-    body > nav {
-        grid-template-columns: 2fr 4fr 2fr;
-    }
-
-    body > nav::before,
-    body > nav::after {
-        background-size: 50% 100%;
-    }
-}
-
-
-/* Smartphone Layout */
-
-@media screen and (max-width: 480px) {
-
-    body > nav ul {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    body > nav a {
-        min-height: 56px;
-        padding: 10px 8px;
-        font-size: 1.75rem;
-        letter-spacing: 1px;
-    }
-}
-
-
-/* ==============================
-   WESTERN BRANDED HEADER
-   ============================== */
-
-.brand-header {
-    background-color: #ead2b0;
-    background-image: url("../Images/Canvas Texture.png");
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-
-    box-sizing: border-box;
-    height: 246px;
-    padding: 10px 20px;
-
-    display: grid;
-    grid-template-columns: 1fr 2.6fr 1fr;
-    grid-template-rows: minmax(0, 1fr);
-
-    align-items: center;
-    justify-items: center;
-    gap: 30px;
-
-    border-bottom: none;
-    isolation: isolate;
-}
-
-
-/* General Header Image Styling */
-
-.brand-header img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    min-width: 0;
-    min-height: 0;
-
-    object-fit: contain;
-    mix-blend-mode: multiply;
-}
-
-
-/* Left and Right Illustrations */
-
-.brand-header .header-left,
-.brand-header .header-right {
-    height: 82%;
-}
-
-
-/* Center Restaurant Title */
-
-.brand-header .header-title {
-    height: 100%;
-}
-
-
-/* Tablet Header */
-
-@media screen and (max-width: 768px) {
-
-    .brand-header {
-        height: 210px;
-        padding: 10px;
-        gap: 15px;
-    }
-
-}
-
-
-/* Smartphone Header */
-
-@media screen and (max-width: 480px) {
-
-    .brand-header {
-        height: 180px;
-        grid-template-columns: 1fr;
-        padding: 10px;
-        gap: 0;
-    }
-
-    .brand-header .header-left,
-    .brand-header .header-right {
-        display: none;
-    }
-
-}
-
 
 /* ==============================
    WESTERN MENU TITLE
@@ -1109,189 +856,3 @@ main > section > h2 {
 #to-go-orders a {
     color: #a61022;
 }
-
-
-
-
-/* ==============================
-   GILDED MAIN NAVIGATION - V2
-   ============================== */
-
-body > nav {
-    display: block;
-
-    background: #af8050
-        url("../Images/wood-panel-4.png")
-        repeat-x left center / 6.25% 100%;
-
-    border-top: 5px solid #a61022;
-    border-bottom: 10px solid #a61022;
-    padding: 0;
-}
-
-
-/* Hide Previous Decorative Side Panels */
-
-body > nav::before,
-body > nav::after {
-    display: none;
-}
-
-
-/* Main Navigation Layout */
-
-body > nav ul {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 220px));
-
-    justify-content: center;
-    align-items: center;
-    gap: 24px;
-
-    width: 100%;
-    max-width: 984px;
-    box-sizing: border-box;
-
-    margin: 0 auto;
-    padding: 10px 16px;
-}
-
-body > nav li {
-    min-width: 0;
-    width: auto;
-}
-
-
-/* Gilded Main Navigation Buttons */
-
-body > nav li:nth-child(n) a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    box-sizing: border-box;
-
-    width: 100%;
-    height: auto;
-    min-height: 0;
-    aspect-ratio: 300 / 146;
-
-    padding: 0 17%;
-
-    background: transparent
-        url("../Images/western-plaque-v2.svg")
-        no-repeat center / contain;
-
-    border: none;
-    border-radius: 0;
-    box-shadow: none;
-
-    color: #2f1b12;
-    font-family: "Smokum", Georgia, serif;
-    font-size: 2.25rem;
-    font-weight: normal;
-    line-height: 1;
-    letter-spacing: 0;
-
-    text-align: center;
-    text-decoration: none;
-    text-shadow: none;
-
-    transition:
-        color 0.3s ease,
-        text-shadow 0.3s ease;
-}
-
-
-/* Burning Ember Hover Effect */
-
-body > nav li:nth-child(n) a:hover,
-body > nav li:nth-child(n) a:focus {
-    background-color: transparent;
-    background-image:
-        url("../Images/western-plaque-v2-ember.svg");
-
-    color: #fff0c9;
-
-    text-shadow:
-        0 0 2px #ffbd55,
-        0 0 5px #ff6a00,
-        0 0 10px #ef3000;
-
-    box-shadow: none;
-}
-
-
-/* Accessible Keyboard Focus */
-
-body > nav li:nth-child(n) a:focus-visible {
-    outline: 2px solid #f4e7d3;
-    outline-offset: 2px;
-}
-
-
-/* Smaller Desktop Layout */
-
-@media screen and (max-width: 1000px) {
-
-    body > nav li:nth-child(n) a {
-        font-size: 1.75rem;
-    }
-}
-
-
-/* Tablet Layout */
-
-@media screen and (max-width: 850px) {
-
-    body > nav {
-        background-size: 12.5% 100%;
-    }
-
-    body > nav ul {
-        grid-template-columns:
-            repeat(2, minmax(0, 220px));
-
-        gap: 12px;
-    }
-
-    body > nav li:nth-child(n) a {
-        font-size: 1.75rem;
-    }
-}
-
-
-/* Smartphone Layout */
-
-@media screen and (max-width: 480px) {
-
-    body > nav ul {
-        padding: 8px 12px;
-    }
-
-    body > nav li:nth-child(n) a {
-        font-size: 1.25rem;
-    }
-}
-
-
-/* Narrow Smartphone Layout */
-
-@media screen and (max-width: 360px) {
-
-    body > nav li:nth-child(n) a {
-        font-size: 1.1rem;
-    }
-}
-
-
-/* Accessibility - Reduced Motion */
-
-@media (prefers-reduced-motion: reduce) {
-
-    body > nav li:nth-child(n) a {
-        transition: none;
-    }
-}
-
-
