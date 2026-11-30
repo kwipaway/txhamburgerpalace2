@@ -243,21 +243,84 @@ main h2 {
     margin: 0;
 }
 
+
+/* Western Plaque Category Buttons */
+
 .category-nav a {
-    display: block;
-    background-color: #ead2b0;
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+    background-color: transparent;
     color: #2f1b12;
 
     text-decoration: none;
     text-align: center;
 
     padding: 12px 18px;
-    border: 1px solid #7a2a21;
-    border-radius: 5px;
+    min-height: 44px;
 
-    transition: background-color 0.3s ease,
-                color 0.3s ease,
-                text-shadow 0.3s ease;
+    border: none;
+    border-radius: 0;
+
+    transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease;
+}
+
+
+/* Decorative Category Plaque Layers */
+
+.category-nav a::before,
+.category-nav a::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+
+    clip-path: polygon(
+        8px 0,
+        calc(100% - 8px) 0,
+        calc(100% - 8px) 4px,
+        calc(100% - 4px) 4px,
+        calc(100% - 4px) 8px,
+        100% 8px,
+        100% calc(100% - 8px),
+        calc(100% - 4px) calc(100% - 8px),
+        calc(100% - 4px) calc(100% - 4px),
+        calc(100% - 8px) calc(100% - 4px),
+        calc(100% - 8px) 100%,
+        8px 100%,
+        8px calc(100% - 4px),
+        4px calc(100% - 4px),
+        4px calc(100% - 8px),
+        0 calc(100% - 8px),
+        0 8px,
+        4px 8px,
+        4px 4px,
+        8px 4px
+    );
+}
+
+
+/* Outer Crimson Category Plaque */
+
+.category-nav a::before {
+    inset: 0;
+    background-color: #a61022;
+    z-index: -2;
+}
+
+
+/* Inner Parchment Category Plaque */
+
+.category-nav a::after {
+    inset: 1px;
+    background-color: #ead2b0;
+    z-index: -1;
 }
 
 
@@ -265,7 +328,6 @@ main h2 {
 
 .category-nav a:hover,
 .category-nav a:focus {
-    background-color: #4a2a1b;
     color: #ffe0a3;
 
     text-shadow:
@@ -273,11 +335,18 @@ main h2 {
         0 0 8px #b33a2b;
 }
 
-.category-nav a:focus-visible {
-    outline: 2px solid #8b2e24;
-    outline-offset: 3px;
+.category-nav a:hover::after,
+.category-nav a:focus::after {
+    background-color: #4a2a1b;
 }
 
+
+/* Accessible Category Keyboard Focus */
+
+.category-nav a:focus-visible {
+    outline: 2px solid #a61022;
+    outline-offset: 3px;
+}
 
 
 /* ==============================
@@ -922,13 +991,6 @@ main .menu-page-title {
 /* ==============================
    WESTERN MENU PANEL REFINEMENT
    ============================== */
-
-
-/* Crimson Category Button Borders */
-
-.category-nav a {
-    border: 1px solid #a61022;
-}
 
 /* Crimson Menu Panel Borders */
 
