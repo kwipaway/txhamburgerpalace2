@@ -24,15 +24,49 @@ body {
    HORIZONTAL WESTERN HEADER
    ============================== */
 
+/* Canvas Header */
+
 .site-header {
+    background: transparent;
+    border: none;
+    isolation: isolate;
+}
+
+
+/* Canvas Header Transparency Fade */
+
+.site-header::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 -24px;
+
+    z-index: -1;
+    pointer-events: none;
+
     background-color: #efd3ac;
+
     background-image:
-        linear-gradient(rgba(239, 211, 172, 0.65),
-                        rgba(239, 211, 172, 0.65)),
+        linear-gradient(
+            rgba(239, 211, 172, 0.65),
+            rgba(239, 211, 172, 0.65)
+        ),
         url("../Images/Canvas Texture.png");
+
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
+
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        black calc(100% - 24px),
+        transparent 100%
+    );
+
+    mask-image: linear-gradient(
+        to bottom,
+        black calc(100% - 24px),
+        transparent 100%
+    );
 }
 
 /* Logo, Western Scene, and Main Navigation */
@@ -129,15 +163,6 @@ body {
     outline-offset: 3px;
 }
 
-/* Single Solid Wood Accent */
-.wood-accent {
-    height: clamp(12px, 1.25vw, 20px);
-    background: #926644
-        url("../Images/wood-accent-bar.png")
-        no-repeat center / cover;
-    border-top: 3px solid #a61022;
-    border-bottom: 4px solid #a61022;
-}
 
 /* Tablet Header */
 @media screen and (max-width: 1100px) {
@@ -872,12 +897,13 @@ main > section > h2 {
    COMPACT STICKY HEADER AND MENU LAYOUT
    ============================== */
 
-/* Keep main navigation visible during scrolling. */
+/* Keep Main Navigation Visible During Scrolling */
+
 .site-header {
     position: sticky;
     top: 0;
     z-index: 100;
-    box-shadow: 0 2px 6px rgba(47, 27, 18, 0.16);
+    box-shadow: none;
 }
 
 /* Full-width photo; constrain the content below separately. */
@@ -887,34 +913,138 @@ main {
     margin: 0 auto 30px;
 }
 
+
+/* ==============================
+   RESTAURANT MENU HERO
+   ============================== */
+
 main .menu-hero {
     box-sizing: border-box;
+
     min-height: clamp(180px, 20vw, 300px);
+
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 24px;
+
+    padding: 30px 24px 40px;
     margin: 0;
+
     background:
-        linear-gradient(rgba(25, 15, 10, 0.48),
-                        rgba(25, 15, 10, 0.58)),
-        url("../Images/menu-hero-restaurant.jpg") center 53% / cover no-repeat;
+        linear-gradient(
+            rgba(25, 15, 10, 0.48),
+            rgba(25, 15, 10, 0.58)
+        ),
+        url("../Images/menu-hero-restaurant.jpg")
+        center 53% / cover no-repeat;
+
     background-color: #4a2a1b;
-    border-bottom: 3px solid #a61022;
+    border: none;
+
+    /* Fade into the scrollwork background */
+
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        black calc(100% - 50px),
+        transparent 100%
+    );
+
+    mask-image: linear-gradient(
+        to bottom,
+        black calc(100% - 50px),
+        transparent 100%
+    );
 }
+
+
+/* ==============================
+   SYMMETRICAL MENU TITLE
+   ============================== */
 
 .menu-hero .menu-title-wrap {
-    width: min(100%, 800px);
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        auto
+        minmax(0, 1fr);
+
+    align-items: center;
+    justify-content: center;
+
+    gap: clamp(8px, 1.5vw, 22px);
+
+    width: min(100%, 900px);
+    margin: 0 auto;
 }
 
-main .menu-hero .menu-page-title,
-.menu-hero .orn-star {
+
+/* Sancreek Menu Title */
+
+main .menu-hero .menu-page-title {
+    font-family: "Sancreek", Georgia, serif;
+
+    font-size: clamp(1.65rem, 4vw, 4rem);
+    font-weight: normal;
+    line-height: 1.2;
+
+    letter-spacing: 0;
+    white-space: nowrap;
+    text-align: center;
+
     color: #fff0d5;
-    text-shadow: 0 2px 5px #1e100b;
+
+    -webkit-text-stroke: 1px #a61022;
+
+    text-shadow:
+        0 2px 4px rgba(30, 16, 11, 0.75);
+
+    margin: 0;
 }
+
+
+/* Equal Decorative Ornament Groups */
+
+.menu-hero .menu-ornament {
+    display: flex;
+    align-items: center;
+
+    gap: clamp(5px, 1vw, 12px);
+
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+}
+
+
+/* Cream Lines with Crimson Outlines */
 
 .menu-hero .orn-line {
+    flex: 1;
+    min-width: 0;
+
+    box-sizing: border-box;
+    height: 4px;
+
     background-color: #fff0d5;
+    border: 1px solid #a61022;
+}
+
+
+/* Cream Texas Stars with Crimson Outlines */
+
+.menu-hero .orn-star {
+    flex: 0 0 auto;
+
+    font-size: clamp(1rem, 2vw, 1.8rem);
+    line-height: 1;
+
+    color: #fff0d5;
+
+    -webkit-text-stroke: 0.8px #a61022;
+
+    text-shadow:
+        0 2px 3px rgba(30, 16, 11, 0.65);
 }
 
 main > .menu-intro {
@@ -953,6 +1083,7 @@ main .category-nav {
 
 /* Give the tall wrapped navigation room on smaller screens. */
 @media screen and (max-width: 600px) {
+
     main > section {
         width: 94%;
         margin: 20px auto;
@@ -960,7 +1091,27 @@ main .category-nav {
 
     main .menu-hero {
         min-height: 160px;
-        padding: 18px 12px;
+        padding: 18px 12px 28px;
+
+        -webkit-mask-image: linear-gradient(
+            to bottom,
+            black calc(100% - 30px),
+            transparent 100%
+        );
+
+        mask-image: linear-gradient(
+            to bottom,
+            black calc(100% - 30px),
+            transparent 100%
+        );
+    }
+
+    .menu-hero .menu-title-wrap {
+        gap: 8px;
+    }
+
+    .menu-hero .menu-ornament {
+    gap: 5px;
     }
 }
 
