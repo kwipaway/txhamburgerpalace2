@@ -1354,3 +1354,233 @@ main > #burgers > h2 {
     }
 
 }
+
+
+/* ==============================
+   ANTIQUE PARCHMENT MENU PANELS
+   ============================== */
+
+main > section {
+
+    background-color: #f5e8d0;
+
+    background-image:
+        url("../Images/menu-parchment.png");
+
+    background-repeat: repeat;
+    background-size: 512px 512px;
+
+    border: 1px solid #a61022;
+    border-top: 4px solid #a61022;
+    border-radius: 10px;
+
+    box-shadow:
+        inset 0 0 35px rgba(125, 79, 37, 0.20),
+        0 3px 8px rgba(47, 27, 18, 0.15);
+}
+
+
+/* ==============================
+   ENLARGED WESTERN SECTION TITLES
+   ============================== */
+
+main > section > h2 {
+
+    font-family: "Smokum", Georgia, serif;
+
+    font-size: clamp(2.5rem, 4vw, 4rem);
+    font-weight: normal;
+    line-height: 1.2;
+
+    color: #2f1b12;
+
+    text-align: center;
+
+    border-bottom: none;
+
+    padding-bottom: 24px;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+
+/* ==============================
+   PARCHMENT-COMPATIBLE DIVIDERS
+   ============================== */
+
+.section-divider {
+
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+
+    gap: 12px;
+    padding: 0;
+
+    background: transparent;
+
+    color: #a61022;
+}
+
+
+/* Decorative Crimson Lines */
+
+.section-divider::before,
+.section-divider::after {
+
+    content: "";
+
+    flex: 1;
+
+    height: 1px;
+
+    background-color: #a61022;
+}
+
+
+/* Center Texas Star */
+
+.section-divider .star {
+    font-size: 2.25rem;
+}
+
+
+/* Decorative Diamonds */
+
+.section-divider .diamond {
+    font-size: 0.9rem;
+}
+
+
+/* ==============================
+   WESTERN FOOD ITEM TYPOGRAPHY
+   ============================== */
+
+.food-item-name {
+
+    font-family: "Smokum", Georgia, serif;
+
+    font-size: 2rem;
+    font-weight: normal;
+
+    line-height: 1.15;
+    letter-spacing: 0.5px;
+
+    color: #2f1b12;
+
+    margin: 0 0 6px;
+}
+
+
+/* Food Item Prices */
+
+.food-item-price {
+
+    font-size: 1.1rem;
+    font-weight: bold;
+
+    color: #a61022;
+
+    margin: 0 0 6px;
+}
+
+
+/* Food Item Descriptions */
+
+.food-item-description {
+
+    font-size: 1rem;
+
+    line-height: 1.5;
+}
+
+
+/* ==============================
+   REFINED FOOD ITEM PROPORTIONS
+   ============================== */
+
+.food-menu-item {
+
+    padding: 20px 0;
+
+    gap: 24px;
+}
+
+.food-menu-item img {
+
+    width: clamp(110px, 15vw, 220px);
+
+    border-radius: 6px;
+
+    aspect-ratio: 4 / 3;
+}
+
+
+/* ==============================
+   RESPONSIVE PARCHMENT MENU
+   ============================== */
+
+@media screen and (max-width: 1100px) {
+
+    .food-menu-item {
+        gap: 14px;
+    }
+
+    .food-menu-item img {
+        width: clamp(110px, 13vw, 150px);
+    }
+
+    .food-item-name {
+        font-size: 1.75rem;
+    }
+
+}
+
+
+@media screen and (max-width: 800px) {
+
+    .food-menu-item img {
+        width: clamp(110px, 25vw, 160px);
+    }
+
+}
+
+
+@media screen and (max-width: 480px) {
+
+    main > section > h2 {
+        font-size: 2.5rem;
+    }
+
+    .food-menu-item {
+
+        gap: 12px;
+        padding: 16px 0;
+    }
+
+    .food-menu-item img {
+        width: clamp(85px, 28vw, 120px);
+    }
+
+    .food-item-name {
+        font-size: 1.5rem;
+    }
+
+    .food-item-price {
+        font-size: 1rem;
+    }
+
+    .food-item-description {
+        font-size: 0.875rem;
+    }
+
+    .section-divider {
+        gap: 8px;
+    }
+
+    .section-divider .star {
+        font-size: 1.75rem;
+    }
+
+}
