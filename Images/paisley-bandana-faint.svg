@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <style>
+      .line { fill: none; stroke: #d7c0a4; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; opacity: 0.28; }
+      .fill { fill: #d7c0a4; opacity: 0.16; }
+      .dot { fill: #d7c0a4; opacity: 0.22; }
+    </style>
+    <g id="paisley-corner">
+      <path class="line" d="M0,112 C0,45 52,0 118,0"/>
+      <path class="line" d="M25,93 C25,48 57,24 102,24"/>
+      <path class="line" d="M44,78 C52,40 84,24 118,28"/>
+      <path class="line" d="M84,12 C126,15 148,52 139,87 C133,113 111,132 84,132 C62,132 45,118 45,100 C45,82 58,69 76,69 C93,69 106,82 106,98 C106,110 98,119 86,120"/>
+      <path class="fill" d="M126,61 C154,64 166,82 164,101 C162,118 148,128 131,126 C116,124 106,112 109,99 C112,85 126,76 142,78 C134,73 128,67 126,61Z"/>
+      <circle class="dot" cx="35" cy="35" r="4"/>
+      <circle class="dot" cx="61" cy="22" r="3.5"/>
+      <circle class="dot" cx="32" cy="63" r="3"/>
+      <path class="line" d="M118,24 C136,19 155,28 165,43"/>
+    </g>
+    <g id="paisley-side">
+      <path class="line" d="M0,42 C28,8 70,0 112,14 C151,27 174,56 178,92"/>
+      <path class="line" d="M20,42 C43,20 73,15 102,25 C128,34 145,53 149,77"/>
+      <path class="fill" d="M115,43 C140,47 154,64 151,82 C149,97 137,108 121,106 C106,104 97,92 99,79 C102,63 115,52 131,55 C123,50 118,46 115,43Z"/>
+      <circle class="dot" cx="34" cy="18" r="3.5"/>
+      <circle class="dot" cx="63" cy="10" r="2.8"/>
+      <circle class="dot" cx="87" cy="14" r="2.6"/>
+      <path class="line" d="M174,92 C168,113 149,127 128,127 C112,127 101,118 101,105 C101,94 109,86 120,86 C131,86 139,95 139,106"/>
+    </g>
+    <g id="paisley-center">
+      <path class="line" d="M-78,0 C-56,-24 -22,-36 9,-29 C37,-22 57,1 60,28"/>
+      <path class="line" d="M-60,0 C-42,-16 -17,-22 5,-17 C26,-12 40,4 43,22"/>
+      <path class="fill" d="M11,-2 C28,0 39,12 37,27 C35,39 25,48 13,47 C1,46 -7,37 -6,26 C-4,14 6,6 18,8 C14,4 12,1 11,-2Z"/>
+      <circle class="dot" cx="-63" cy="-17" r="3.2"/>
+      <circle class="dot" cx="-41" cy="-25" r="2.8"/>
+      <circle class="dot" cx="-21" cy="-28" r="2.5"/>
+      <path class="line" d="M60,28 C56,46 40,59 23,59 C9,59 -1,51 -1,40 C-1,31 7,23 17,23 C27,23 35,30 35,40"/>
+      <path class="line" d="M78,0 C56,-24 22,-36 -9,-29 C-37,-22 -57,1 -60,28"/>
+      <path class="line" d="M60,0 C42,-16 17,-22 -5,-17 C-26,-12 -40,4 -43,22"/>
+      <path class="fill" d="M-11,-2 C-28,0 -39,12 -37,27 C-35,39 -25,48 -13,47 C-1,46 7,37 6,26 C4,14 -6,6 -18,8 C-14,4 -12,1 -11,-2Z"/>
+    </g>
+  </defs>
+
+  <use href="#paisley-corner" x="36" y="36"/>
+  <use href="#paisley-corner" x="564" y="36" transform="scale(-1,1) translate(-600,0)"/>
+  <use href="#paisley-corner" x="36" y="564" transform="scale(1,-1) translate(0,-600)"/>
+  <use href="#paisley-corner" x="564" y="564" transform="scale(-1,-1) translate(-600,-600)"/>
+
+  <use href="#paisley-side" x="212" y="42"/>
+  <use href="#paisley-side" x="388" y="558" transform="rotate(180 300 300)"/>
+  <use href="#paisley-side" x="42" y="212" transform="rotate(-90 300 300)"/>
+  <use href="#paisley-side" x="558" y="388" transform="rotate(90 300 300)"/>
+
+  <g transform="translate(300 300)">
+    <use href="#paisley-center"/>
+    <circle class="dot" cx="0" cy="0" r="4"/>
+    <path class="line" d="M-16,78 C-6,68 6,68 16,78"/>
+    <path class="line" d="M-16,-78 C-6,-68 6,-68 16,-78"/>
+  </g>
+
+  <circle class="dot" cx="300" cy="116" r="3"/>
+  <circle class="dot" cx="300" cy="484" r="3"/>
+  <circle class="dot" cx="116" cy="300" r="3"/>
+  <circle class="dot" cx="484" cy="300" r="3"/>
+</svg>
