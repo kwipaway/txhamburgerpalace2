@@ -18,8 +18,20 @@ body {
     line-height: 1.5;
     margin: 0;
 }
-
-
+h1 {
+    color: darkred;
+    font-family: "Smokum", Georgia, serif;
+}
+section {
+    background-image: url("../Images/menu-parchment.png");
+    background-color: white;
+    margin: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    border-color: darkred;
+    border-style: solid;
+    border-width: 4px 0;
+}
 /* ==============================
    HORIZONTAL WESTERN HEADER
    ============================== */
