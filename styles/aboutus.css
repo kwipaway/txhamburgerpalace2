@@ -30,8 +30,15 @@ h2 {
     font-size: clamp(2.5rem, 8vw, 6rem);
 }
 
-/* stuff I did ^ */
+.hero h1,
+section h2 {
+    font-family: "Smokum", Georgia, serif;
+}
 
+.hero p {
+    font-size: clamp(1.25rem, 2.5vw, 2rem);
+    font-weight: 700;
+}
 
 /* Texas Hamburger Palace - Menu Page Styles */
 /* Western Rustic Theme */
@@ -51,6 +58,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.5;
     margin: 0;
+    padding-top: 130px;
 }
 
 
@@ -200,6 +208,10 @@ body {
 
 /* Tablet Header */
 @media screen and (max-width: 1100px) {
+    body {
+        padding-top: 220px;
+    }
+
     .header-content {
         flex-wrap: wrap;
         justify-content: center;
@@ -232,6 +244,10 @@ body {
 
 /* Smartphone Header */
 @media screen and (max-width: 600px) {
+    body {
+        padding-top: 145px;
+    }
+
     .header-content {
         padding: 5px 10px;
         gap: 2px;
@@ -688,8 +704,10 @@ main > section > h2 {
 /* Keep Main Navigation Visible During Scrolling */
 
 .site-header {
-    position: sticky;
+    position: fixed;
     top: 0;
+    left: 0;
+    right: 0;
     z-index: 100;
     box-shadow: none;
 }
@@ -903,10 +921,10 @@ main .category-nav {
     }
 }
 
-/* On short landscape screens, do not let a sticky header obscure content. */
+/* Keep the navigation fixed on short landscape screens too. */
 @media screen and (max-height: 420px) {
     .site-header {
-        position: static;
+        position: fixed;
     }
 }
 
