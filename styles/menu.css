@@ -1501,19 +1501,31 @@ main > section > h2 {
    ============================== */
 
 .food-menu-item {
+    align-items: flex-start;
 
-    padding: 20px 0;
+    padding: 24px 0;
 
     gap: 24px;
+
+    border-bottom:
+        1px solid rgba(122, 42, 33, 0.16);
 }
 
 .food-menu-item img {
+    width: clamp(110px, 12vw, 165px);
 
-    width: clamp(110px, 15vw, 220px);
+    aspect-ratio: 4 / 3;
 
     border-radius: 6px;
 
-    aspect-ratio: 4 / 3;
+    box-shadow:
+        0 2px 4px rgba(47, 27, 18, 0.12);
+}
+
+/* Subtle Central Column Divider */
+
+.food-menu-grid::before {
+    opacity: 0.35;
 }
 
 
