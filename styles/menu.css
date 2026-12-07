@@ -1720,3 +1720,212 @@ main > section > h2 {
     }
 
 }
+
+/* ==============================
+   CLICKABLE FOOD IMAGES
+   ============================== */
+
+.food-image-trigger {
+    display: block;
+    flex: 0 0 auto;
+
+    padding: 0;
+    margin: 0;
+
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+
+    cursor: zoom-in;
+}
+
+.food-image-trigger img {
+    transition:
+        filter 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.food-image-trigger:hover img,
+.food-image-trigger:focus-visible img {
+
+    filter: brightness(1.08);
+
+    box-shadow:
+        0 0 4px #ffbc42,
+        0 0 8px rgba(255, 106, 0, 0.65);
+}
+
+.food-image-trigger:focus-visible {
+    outline: 2px solid #a61022;
+    outline-offset: 4px;
+}
+
+
+/* ==============================
+   FOOD IMAGE LIGHTBOX
+   ============================== */
+
+#food-image-dialog {
+
+    box-sizing: border-box;
+
+    width: min(680px, calc(100% - 32px));
+    max-width: 680px;
+    max-height: 92vh;
+
+    margin: auto;
+    padding: 0;
+
+    overflow: auto;
+
+    background-color: #f8f0df;
+
+    background-image:
+        linear-gradient(
+            rgba(248, 240, 223, 0.80),
+            rgba(248, 240, 223, 0.80)
+        ),
+        url("../Images/menu-parchment.png");
+
+    background-size: 100% 100%, 512px 512px;
+
+    color: #2f1b12;
+
+    border: 1px solid #a61022;
+    border-top: 4px solid #a61022;
+    border-radius: 10px;
+
+    box-shadow:
+        0 12px 45px rgba(0, 0, 0, 0.45);
+}
+
+
+/* Darkened Background */
+
+#food-image-dialog::backdrop {
+
+    background-color: rgba(30, 18, 12, 0.78);
+
+    backdrop-filter: blur(4px);
+}
+
+
+/* Lightbox Content */
+
+.food-lightbox-content {
+    padding: 20px;
+}
+
+.food-lightbox-header {
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+
+/* Food Name */
+
+#lightbox-name {
+
+    font-family: "Smokum", Georgia, serif;
+
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: normal;
+    line-height: 1.15;
+
+    color: #2f1b12;
+
+    margin: 0 0 6px;
+}
+
+
+/* Food Price */
+
+#lightbox-price {
+
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #a61022;
+
+    margin: 0;
+}
+
+
+/* Close Button */
+
+#lightbox-close {
+
+    flex-shrink: 0;
+
+    font-family: Arial, sans-serif;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+
+/* Enlarged Food Photograph */
+
+#lightbox-image {
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    max-height: 62vh;
+
+    object-fit: contain;
+
+    border-radius: 6px;
+}
+
+
+/* Illustrative Image Disclosure */
+
+.food-lightbox-note {
+
+    font-size: 0.8rem;
+    font-style: italic;
+    text-align: center;
+
+    color: #6b5140;
+
+    margin: 16px 0 0;
+}
+
+
+/* Prevent Background Scrolling */
+
+body:has(#food-image-dialog[open]) {
+    overflow: hidden;
+}
+
+
+/* Mobile Lightbox */
+
+@media screen and (max-width: 480px) {
+
+    .food-lightbox-content {
+        padding: 12px;
+    }
+
+    #lightbox-name {
+        font-size: 2rem;
+    }
+
+}
+
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .food-image-trigger img {
+        transition: none;
+    }
+
+}

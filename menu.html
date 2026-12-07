@@ -993,6 +993,171 @@
 
         </script>
 
+        <!-- ==============================
+            FOOD IMAGE LIGHTBOX
+            ============================== -->
+
+        <dialog id="food-image-dialog"
+            aria-labelledby="lightbox-name">
+
+            <div class="food-lightbox-content">
+
+                <div class="food-lightbox-header">
+
+                    <div>
+                        <h2 id="lightbox-name"></h2>
+
+                        <p id="lightbox-price"></p>
+                    </div>
+
+                    <button type="button"
+                        id="lightbox-close"
+                        class="food-action-button"
+                        aria-label="Close enlarged food image"
+                        title="Close">
+
+                        &times;
+
+                    </button>
+
+                </div>
+
+                <img id="lightbox-image"
+                    src="Images/hamburger.png"
+                    alt="">
+
+                <p class="food-lightbox-note">
+                    AI-generated imagery for illustrative purposes.
+                    Actual presentation may vary.
+                </p>
+
+            </div>
+
+        </dialog>
+
+        <!-- Food Image Lightbox Functionality -->
+
+        <script>
+
+            (function () {
+
+                const dialog =
+                    document.getElementById("food-image-dialog");
+
+                const enlargedImage =
+                    document.getElementById("lightbox-image");
+
+                const lightboxName =
+                    document.getElementById("lightbox-name");
+
+                const lightboxPrice =
+                    document.getElementById("lightbox-price");
+
+                const closeButton =
+                    document.getElementById("lightbox-close");
+
+
+                // Make every food photograph clickable.
+
+                document.querySelectorAll(".food-menu-item")
+                    .forEach(function (item) {
+
+                        const image =
+                            item.querySelector("img");
+
+                        const name =
+                            item.querySelector(".food-item-name");
+
+                        const price =
+                            item.querySelector(".food-item-price");
+
+
+                        if (!image || !name) {
+                            return;
+                        }
+
+
+                        // Prevent duplicate image buttons.
+
+                        if (image.closest(".food-image-trigger")) {
+                            return;
+                        }
+
+
+                        // Create an accessible image button.
+
+                        const imageButton =
+                            document.createElement("button");
+
+                        imageButton.type = "button";
+
+                        imageButton.className =
+                            "food-image-trigger";
+
+                        imageButton.title =
+                            "Take a closer look!";
+
+                        imageButton.setAttribute(
+                            "aria-label",
+                            "Enlarge image of " + name.textContent.trim()
+                        );
+
+
+                        // Place the existing image inside the button.
+
+                        image.before(imageButton);
+
+                        imageButton.appendChild(image);
+
+
+                        // Open the lightbox.
+
+                        imageButton.addEventListener("click", function () {
+
+                            enlargedImage.src =
+                                image.currentSrc || image.src;
+
+                            enlargedImage.alt =
+                                image.alt;
+
+                            lightboxName.textContent =
+                                name.textContent.trim();
+
+                            lightboxPrice.textContent =
+                                price ? price.textContent.trim() : "";
+
+                            dialog.showModal();
+
+                        });
+
+                    });
+
+
+                // Close using the X button.
+
+                closeButton.addEventListener("click", function () {
+
+                    dialog.close();
+
+                });
+
+
+                // Close when clicking outside the lightbox.
+
+                dialog.addEventListener("click", function (event) {
+
+                    if (event.target === dialog) {
+
+                        dialog.close();
+
+                    }
+
+                });
+
+            })();
+
+        </script>
+
 </body>
 </html>
 
