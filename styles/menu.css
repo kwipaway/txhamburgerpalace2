@@ -2207,3 +2207,14 @@ main > section.personal-menu-hidden,
     }
 
 }
+
+/* ==============================
+   PREVENT DUPLICATE RETURN LINKS
+   ============================== */
+
+body:has(> #show-favorites:target) .menu-return,
+body:has(> #show-saved:target) .menu-return {
+
+    display: none;
+
+}
