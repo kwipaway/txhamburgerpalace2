@@ -144,7 +144,7 @@
     </p>
 
     <ul class="food-menu-grid">
-
+       
         <!-- Hamburger -->
 
         <li class="food-menu-item">
@@ -158,8 +158,41 @@
                 <p class="food-item-price">$8.25</p>
             </div>
 
-        </li>
+            <!-- Customer Interaction Buttons -->
 
+            <div class="food-item-actions">
+
+                <button type="button"
+                    class="food-action-button"
+                    data-item="hamburger"
+                    data-action="like"
+                    aria-label="Had it, loved it! Hamburger"
+                    aria-pressed="false"
+                    title="Had it, loved it!">
+
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>
+                    </svg>
+
+                </button>
+
+                <button type="button"
+                    class="food-action-button"
+                    data-item="hamburger"
+                    data-action="bookmark"
+                    aria-label="Want to try Hamburger"
+                    aria-pressed="false"
+                    title="Want to try this">
+
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 3h12v18l-6-4-6 4Z"/>
+                    </svg>
+
+                </button>
+
+            </div>
+
+        </li>
 
         <!-- Cheeseburger -->
 
@@ -804,6 +837,57 @@
     <footer>
         <p>&copy; 2026 Texas Hamburger Palace</p>
     </footer>
+
+    <!-- Food Item Interaction Functionality -->
+
+    <script>
+
+        document.querySelectorAll(".food-action-button")
+            .forEach(function (button) {
+
+                const storageKey =
+                    "thp-" +
+                    button.dataset.item +
+                    "-" +
+                    button.dataset.action;
+
+                // Restore previous selection
+
+                try {
+                    if (localStorage.getItem(storageKey) === "true") {
+                        button.setAttribute("aria-pressed", "true");
+                    }
+                } catch (error) {
+                    // Storage may be unavailable in some browsers.
+                }
+
+                // Toggle selection when clicked
+
+                button.addEventListener("click", function () {
+
+                    const selected =
+                        button.getAttribute("aria-pressed") === "true";
+
+                    button.setAttribute(
+                        "aria-pressed",
+                        String(!selected)
+                    );
+
+                    try {
+                        localStorage.setItem(
+                            storageKey,
+                            String(!selected)
+                        );
+                    } catch (error) {
+                        // Buttons still function without storage.
+                    }
+
+                });
+
+            });
+
+    </script>
+
 </body>
 </html>
 

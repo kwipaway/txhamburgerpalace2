@@ -1596,3 +1596,122 @@ main > section > h2 {
     }
 
 }
+
+
+/* ==============================
+   FOOD ITEM INTERACTION BUTTONS
+   ============================== */
+
+.food-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    margin-left: auto;
+}
+
+
+/* Default Button Appearance */
+
+.food-action-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+    padding: 0;
+
+    background-color: #fff8eb;
+    color: #a61022;
+
+    border: 1px solid #a61022;
+    border-radius: 50%;
+
+    box-shadow:
+        0 2px 4px rgba(47, 27, 18, 0.15);
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+/* Button Icons */
+
+.food-action-button svg {
+    width: 20px;
+    height: 20px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* Selected Button Appearance */
+
+.food-action-button[aria-pressed="true"] {
+    background-color: #a61022;
+    color: #fff8eb;
+}
+
+.food-action-button[aria-pressed="true"] svg {
+    fill: currentColor;
+}
+
+/* Burning Ember Hover Effect */
+
+.food-action-button:hover,
+.food-action-button:focus-visible {
+    background-color: #2f1b12;
+    color: #fff0c9;
+    border-color: #ff8c32;
+
+    box-shadow:
+        0 0 4px #ffbc42,
+        0 0 8px #ff6a00,
+        0 0 12px rgba(166, 16, 34, 0.65);
+}
+
+.food-action-button:hover svg,
+.food-action-button:focus-visible svg {
+    filter: drop-shadow(0 0 3px #ff6a00);
+}
+
+
+/* Accessible Keyboard Focus */
+
+.food-action-button:focus-visible {
+    outline: 2px solid #a61022;
+    outline-offset: 4px;
+}
+
+
+/* Responsive Interaction Buttons */
+
+@media screen and (max-width: 1100px) {
+
+    .food-item-actions {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+}
+
+
+/* Accessibility - Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .food-action-button {
+        transition: none;
+    }
+
+}
