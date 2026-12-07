@@ -838,55 +838,160 @@
         <p>&copy; 2026 Texas Hamburger Palace</p>
     </footer>
 
-    <!-- Food Item Interaction Functionality -->
+   
+        <!-- Food Item Interaction Functionality -->
 
-    <script>
+        <script>
 
-        document.querySelectorAll(".food-action-button")
-            .forEach(function (button) {
+            // Define the customer interaction buttons.
 
-                const storageKey =
-                    "thp-" +
-                    button.dataset.item +
-                    "-" +
-                    button.dataset.action;
+            const foodActions = [
 
-                // Restore previous selection
+                {
+                    action: "like",
+                    label: "Now That's Good Eatin'!",
+                    path: "M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
+                },
 
-                try {
-                    if (localStorage.getItem(storageKey) === "true") {
-                        button.setAttribute("aria-pressed", "true");
-                    }
-                } catch (error) {
-                    // Storage may be unavailable in some browsers.
+                {
+                    action: "bookmark",
+                    label: "Gotta Try This!",
+                    path: "M6 3h12v18l-6-4-6 4Z"
                 }
 
-                // Toggle selection when clicked
+            ];
 
-                button.addEventListener("click", function () {
 
-                    const selected =
-                        button.getAttribute("aria-pressed") === "true";
+            // Automatically add buttons to every food item.
 
-                    button.setAttribute(
-                        "aria-pressed",
-                        String(!selected)
-                    );
+            document.querySelectorAll(".food-menu-item")
+                .forEach(function (item) {
 
-                    try {
-                        localStorage.setItem(
-                            storageKey,
-                            String(!selected)
-                        );
-                    } catch (error) {
-                        // Buttons still function without storage.
+                    const nameElement =
+                        item.querySelector(".food-item-name");
+
+                    if (!nameElement) {
+                        return;
                     }
+
+                    const itemName =
+                        nameElement.textContent.trim();
+
+                    const itemID =
+                        itemName.toLowerCase().replace(/\s+/g, "-");
+
+
+                    // Create or reuse the button container.
+
+                    let actions =
+                        item.querySelector(".food-item-actions");
+
+                    if (!actions) {
+
+                        actions = document.createElement("div");
+
+                        actions.className = "food-item-actions";
+
+                        item.appendChild(actions);
+
+                    }
+
+                    // Prevent duplicate buttons.
+
+                    actions.replaceChildren();
+
+
+                    foodActions.forEach(function (action) {
+
+                        const button =
+                            document.createElement("button");
+
+                        button.type = "button";
+
+                        button.className = "food-action-button";
+
+                        button.dataset.item = itemID;
+
+                        button.dataset.action = action.action;
+
+                        button.title = action.label;
+
+                        button.setAttribute(
+                            "aria-label",
+                            action.label + " " + itemName
+                        );
+
+                        button.setAttribute(
+                            "aria-pressed",
+                            "false"
+                        );
+
+
+                        // Create the button icon.
+
+                        button.innerHTML =
+                            '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+                            '<path d="' + action.path + '"/>' +
+                            '</svg>';
+
+
+                        // Create a unique local storage key.
+
+                        const storageKey =
+                            "thp-" + itemID + "-" + action.action;
+
+
+                        // Restore previous selections.
+
+                        try {
+
+                            if (localStorage.getItem(storageKey) === "true") {
+
+                                button.setAttribute(
+                                    "aria-pressed",
+                                    "true"
+                                );
+
+                            }
+
+                        } catch (error) {
+                            // Continue if storage is unavailable.
+                        }
+
+
+                        // Toggle the selected button.
+
+                        button.addEventListener("click", function () {
+
+                            const selected =
+                                button.getAttribute("aria-pressed") === "true";
+
+                            button.setAttribute(
+                                "aria-pressed",
+                                String(!selected)
+                            );
+
+                            try {
+
+                                localStorage.setItem(
+                                    storageKey,
+                                    String(!selected)
+                                );
+
+                            } catch (error) {
+                                // Continue if storage is unavailable.
+                            }
+
+                        });
+
+
+                        actions.appendChild(button);
+
+                    });
 
                 });
 
-            });
-
-    </script>
+        </script>
 
 </body>
 </html>
