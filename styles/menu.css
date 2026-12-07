@@ -1929,3 +1929,184 @@ body:has(#food-image-dialog[open]) {
     }
 
 }
+
+
+/* ==============================
+   PERSONAL MENU FILTERS
+   ============================== */
+
+.personal-menu-nav {
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 14px;
+
+    margin: 0 auto 24px;
+    padding: 0 12px;
+}
+
+
+/* Personal Menu Buttons */
+
+.personal-menu-link {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    box-sizing: border-box;
+    min-height: 44px;
+
+    padding: 10px 24px;
+
+    background-color: #fff8eb;
+
+    border: 1px solid #a61022;
+    border-radius: 30px;
+
+    font-family: "Smokum", Georgia, serif;
+    font-size: 1.35rem;
+
+    color: #2f1b12;
+    text-decoration: none;
+
+    box-shadow:
+        0 2px 4px rgba(47, 27, 18, 0.12);
+
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+/* Heart and Bookmark Icons */
+
+.personal-menu-link svg {
+
+    flex-shrink: 0;
+
+    width: 20px;
+    height: 20px;
+
+    fill: none;
+    stroke: #a61022;
+    stroke-width: 1.6;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+}
+
+
+/* Selected Filter */
+
+.personal-menu-link[aria-current="true"] {
+
+    background-color: #a61022;
+    color: #fff8eb;
+}
+
+.personal-menu-link[aria-current="true"] svg {
+
+    fill: #fff8eb;
+    stroke: #fff8eb;
+}
+
+
+/* Burning Ember Hover Effect */
+
+.personal-menu-link:hover,
+.personal-menu-link:focus-visible {
+
+    background-color: #2f1b12;
+    color: #fff0c9;
+
+    border-color: #ff8c32;
+
+    box-shadow:
+        0 0 4px #ffbc42,
+        0 0 8px #ff6a00,
+        0 0 12px rgba(166, 16, 34, 0.65);
+}
+
+.personal-menu-link:hover svg,
+.personal-menu-link:focus-visible svg {
+
+    stroke: #fff0c9;
+
+    filter: drop-shadow(0 0 3px #ff6a00);
+}
+
+.personal-menu-link:focus-visible {
+
+    outline: 2px solid #a61022;
+    outline-offset: 4px;
+}
+
+
+/* Personal Menu Status Message */
+
+#personal-menu-message {
+
+    color: #4a2a1b;
+    text-align: center;
+
+    width: 90%;
+    margin: 12px auto;
+}
+
+#personal-menu-message:empty {
+    margin: 0;
+}
+
+#personal-menu-return {
+
+    text-align: center;
+    margin: 10px auto 24px;
+}
+
+#personal-menu-return a {
+
+    color: #a61022;
+    font-weight: bold;
+}
+
+
+/* Hide Unmatched Food Items and Categories */
+
+main > section.personal-menu-hidden,
+.food-menu-item.personal-menu-hidden {
+
+    display: none !important;
+}
+
+
+/* Smartphone Filter Buttons */
+
+@media screen and (max-width: 480px) {
+
+    .personal-menu-nav {
+        gap: 10px;
+    }
+
+    .personal-menu-link {
+
+        font-size: 1.15rem;
+        padding: 10px 16px;
+    }
+
+}
+
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .personal-menu-link {
+        transition: none;
+    }
+
+}

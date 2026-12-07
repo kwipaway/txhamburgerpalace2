@@ -42,6 +42,15 @@
     <span id="show-drinks" class="menu-target category-filter"
         aria-hidden="true"></span>
 
+    <!-- Personal Menu Navigation Targets -->
+
+    <span id="show-favorites"
+        class="menu-target"
+        aria-hidden="true"></span>
+
+    <span id="show-saved"
+        class="menu-target"
+        aria-hidden="true"></span>
 
      <!-- Restaurant Header and Main Website Navigation -->
     <header class="site-header">
@@ -123,6 +132,58 @@
     </nav>
 
 
+<!-- ==============================
+     PERSONAL MENU FILTERS
+     ============================== -->
+
+<div id="personal-menu-controls" hidden>
+
+    <nav class="personal-menu-nav"
+        aria-label="Personal menu filters">
+
+        <a href="#show-favorites"
+            class="personal-menu-link">
+
+            <svg viewBox="0 0 24 24"
+                aria-hidden="true">
+
+                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>
+
+            </svg>
+
+            My Favorites
+
+        </a>
+
+        <a href="#show-saved"
+            class="personal-menu-link">
+
+            <svg viewBox="0 0 24 24"
+                aria-hidden="true">
+
+                <path d="M6 3h12v18l-6-4-6 4Z"/>
+
+            </svg>
+
+            Save for Later
+
+        </a>
+
+    </nav>
+
+    <p id="personal-menu-message"
+        role="status"
+        aria-live="polite"></p>
+
+    <p id="personal-menu-return" hidden>
+
+        <a href="#all-items">
+            Return to All Items
+        </a>
+
+    </p>
+
+</div>
 
 
 <!-- Burgers Section -->
@@ -1153,6 +1214,207 @@
                     }
 
                 });
+
+            })();
+
+        </script>
+
+        <!-- Personal Menu Filtering Functionality -->
+
+        <script>
+
+            (function () {
+
+                const controls =
+                    document.getElementById("personal-menu-controls");
+
+                const message =
+                    document.getElementById("personal-menu-message");
+
+                const returnLink =
+                    document.getElementById("personal-menu-return");
+
+                const filterLinks =
+                    document.querySelectorAll(".personal-menu-link");
+
+
+                // Update the personal menu filter.
+
+                function updatePersonalMenu() {
+
+                    const hash = window.location.hash;
+
+                    let activeAction = null;
+
+                    if (hash === "#show-favorites") {
+
+                        activeAction = "like";
+
+                    } else if (hash === "#show-saved") {
+
+                        activeAction = "bookmark";
+
+                    }
+
+
+                    // Update the appearance of the filter buttons.
+
+                    filterLinks.forEach(function (link) {
+
+                        if (link.getAttribute("href") === hash) {
+
+                            link.setAttribute("aria-current", "true");
+
+                        } else {
+
+                            link.removeAttribute("aria-current");
+
+                        }
+
+                    });
+
+
+                    let matchingItems = 0;
+
+
+                    // Review every individual food item.
+
+                    document.querySelectorAll(".food-menu-item")
+                        .forEach(function (item) {
+
+                            const selectedButton =
+                                activeAction
+                                    ? item.querySelector(
+                                        '.food-action-button[data-action="' +
+                                        activeAction + '"]'
+                                    )
+                                    : null;
+
+                            const matches =
+                                !activeAction ||
+                                (
+                                    selectedButton &&
+                                    selectedButton.getAttribute(
+                                        "aria-pressed"
+                                    ) === "true"
+                                );
+
+                            item.classList.toggle(
+                                "personal-menu-hidden",
+                                !matches
+                            );
+
+                            if (matches && activeAction) {
+
+                                matchingItems++;
+
+                            }
+
+                        });
+
+
+                    // Hide categories without matching food items.
+
+                    document.querySelectorAll("main > section")
+                        .forEach(function (section) {
+
+                            // Keep To-Go Orders available.
+
+                            if (section.id === "to-go-orders") {
+                                return;
+                            }
+
+                            const visibleItem =
+                                section.querySelector(
+                                    ".food-menu-item:not(.personal-menu-hidden)"
+                                );
+
+                            section.classList.toggle(
+                                "personal-menu-hidden",
+                                Boolean(activeAction && !visibleItem)
+                            );
+
+                        });
+
+
+                    // Show a message for the active filter.
+
+                    returnLink.hidden = !activeAction;
+
+                    if (activeAction === "like") {
+
+                        message.textContent =
+                            matchingItems === 0
+                                ? "No favorites yet! Tap a heart on any food item to add it here."
+                                : "Your favorite menu items (" +
+                                    matchingItems + ")";
+
+                    } else if (activeAction === "bookmark") {
+
+                        message.textContent =
+                            matchingItems === 0
+                                ? "Nothing saved yet! Bookmark something you've gotta try."
+                                : "Your saved menu items (" +
+                                    matchingItems + ")";
+
+                    } else {
+
+                        message.textContent = "";
+
+                    }
+
+                }
+
+
+                // Update when a different menu category is selected.
+
+                window.addEventListener(
+                    "hashchange",
+                    updatePersonalMenu
+                );
+
+
+                // Update when a heart or bookmark is clicked.
+
+                document.addEventListener("click", function (event) {
+
+                    const button =
+                        event.target.closest(
+                            ".food-menu-item .food-action-button"
+                        );
+
+                    if (button) {
+
+                        const item =
+                            button.closest(".food-menu-item");
+
+                        updatePersonalMenu();
+
+                        // Restore focus if the item was filtered out.
+
+                        if (item.classList.contains("personal-menu-hidden")) {
+
+                            const activeLink =
+                                controls.querySelector(
+                                    '[aria-current="true"]'
+                                );
+
+                            if (activeLink) {
+                                activeLink.focus();
+                            }
+
+                        }
+
+                    }
+
+                });
+
+
+                // Initialize the personal menu filters.
+
+                updatePersonalMenu();
+
+                controls.hidden = false;
 
             })();
 
