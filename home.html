@@ -47,7 +47,7 @@
         </section>
 
         <section class="home-intro reveal-section" aria-label="Welcome">
-            <h1>Welcome to Texas Hamburger Palace — a neighborhood burger stop serving classic favorites with a little Texas-sized character.</h1>
+            <p>Welcome to Texas Hamburger Palace — a neighborhood burger stop serving classic favorites with a little Texas-sized character.</p>
         </section>
 
         <!-- Featured burgers: each panel is designed as a full-screen scroll moment. -->
@@ -126,6 +126,21 @@
                 <p><strong>Saturday:</strong> 11:00 a.m. – 4:00 p.m. &nbsp; <strong>Sunday:</strong> Closed</p>
                 <p><a class="text-link" href="tel:+17139815151">Call us: (713) 981-5151</a></p>
             </div>
+            <div class="location-map">
+                <iframe
+                    title="Google Maps directions to Texas Hamburger Palace"
+                    src="https://www.google.com/maps?q=5757+Ranchester,+Houston,+TX+77036&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <p class="map-directions">
+                <a class="text-link"
+                   href="https://www.google.com/maps/dir/?api=1&destination=5757+Ranchester,+Houston,+TX+77036"
+                   target="_blank"
+                   rel="noopener noreferrer">Get directions in Google Maps ↗</a>
+            </p>
         </section>
     </main>
 
@@ -154,39 +169,25 @@
         })();
     </script>
 
-
-<script>
- window.difyChatbotConfig = {
-  token: 'WvMi9t96Wvpreq8X',
-  baseUrl: 'https://udify.app',
-  inputs: {
-    // You can define the inputs from the Start node here
-    // key is the variable name
-    // e.g.
-    // name: "NAME"
-  },
-  systemVariables: {
-    // user_id: 'YOU CAN DEFINE USER ID HERE',
-    // conversation_id: 'YOU CAN DEFINE CONVERSATION ID HERE, IT MUST BE A VALID UUID',
-  },
-  userVariables: {
-    // avatar_url: 'YOU CAN DEFINE USER AVATAR URL HERE',
-    // name: 'YOU CAN DEFINE USER NAME HERE',
-  },
- }
-</script>
-<script
- src="https://udify.app/embed.min.js"
- id="WvMi9t96Wvpreq8X"
- defer>
-</script>
-<style>
-  #dify-chatbot-bubble-button {
-    background-color: #1C64F2 !important;
-  }
-  #dify-chatbot-bubble-window {
-    width: 24rem !important;
-    height: 40rem !important;
-  }
-</style>
-
+    <!-- Dify Chatbot -->
+    <script>
+        window.difyChatbotConfig = {
+            token: 'WvMi9t96Wvpreq8X',
+            baseUrl: 'https://udify.app',
+            inputs: {},
+            systemVariables: {},
+            userVariables: {}
+        };
+    </script>
+    <script src="https://udify.app/embed.min.js" id="WvMi9t96Wvpreq8X" defer></script>
+    <style>
+        #dify-chatbot-bubble-button {
+            background-color: #1C64F2 !important;
+        }
+        #dify-chatbot-bubble-window {
+            width: 24rem !important;
+            height: 40rem !important;
+        }
+    </style>
+</body>
+</html>
