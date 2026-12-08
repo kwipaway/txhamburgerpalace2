@@ -2271,3 +2271,135 @@ body:has(> #show-saved:target) .menu-return {
     }
 
 }
+
+/* ==============================
+   BURGER OPTIONS AND EXTRAS
+   ============================== */
+
+
+/* Center Supplementary Pricing Tables */
+
+#patty-options .menu-table,
+#burger-extras .menu-table {
+
+    width: 100%;
+    max-width: 720px;
+
+    margin: 10px auto 20px;
+
+    border-collapse: separate;
+    border-spacing: 0 12px;
+}
+
+
+/* Preserve Accessible Table Headings */
+
+#patty-options .menu-table caption,
+#patty-options .menu-table thead,
+#burger-extras .menu-table caption,
+#burger-extras .menu-table thead {
+
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    padding: 0;
+    margin: -1px;
+
+    overflow: hidden;
+
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+
+/* Supplementary Item Names */
+
+#patty-options .menu-table tbody th,
+#burger-extras .menu-table tbody th {
+
+    font-family: "Smokum", Georgia, serif;
+    font-size: 1.6rem;
+    font-weight: normal;
+
+    color: #2f1b12;
+
+    text-align: left;
+
+    padding: 8px 0;
+
+    border: none;
+    background: transparent;
+}
+
+
+/* Supplementary Item Prices */
+
+#patty-options .menu-table tbody td,
+#burger-extras .menu-table tbody td {
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.05rem;
+    font-weight: bold;
+
+    color: #a61022;
+
+    text-align: right;
+    white-space: nowrap;
+
+    padding: 8px 0 8px 20px;
+
+    border: none;
+    background: transparent;
+}
+
+
+/* Subtle Dotted Row Separators */
+
+#patty-options .menu-table tbody th,
+#patty-options .menu-table tbody td,
+#burger-extras .menu-table tbody th,
+#burger-extras .menu-table tbody td {
+
+    border-bottom:
+        1px dotted rgba(122, 42, 33, 0.30);
+}
+
+
+/* Remove Final Row Separator */
+
+#patty-options .menu-table tbody tr:last-child th,
+#patty-options .menu-table tbody tr:last-child td,
+#burger-extras .menu-table tbody tr:last-child th,
+#burger-extras .menu-table tbody tr:last-child td {
+
+    border-bottom: none;
+}
+
+
+/* Responsive Supplementary Pricing */
+
+@media screen and (max-width: 600px) {
+
+    #patty-options .menu-table,
+    #burger-extras .menu-table {
+
+        max-width: 100%;
+        border-spacing: 0 8px;
+    }
+
+    #patty-options .menu-table tbody th,
+    #burger-extras .menu-table tbody th {
+
+        font-size: 1.35rem;
+    }
+
+    #patty-options .menu-table tbody td,
+    #burger-extras .menu-table tbody td {
+
+        font-size: 1rem;
+    }
+
+}
