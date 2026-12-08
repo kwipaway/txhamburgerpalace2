@@ -880,3 +880,22 @@ html {
         text-align: left;
     }
 }
+
+/* Softer parchment treatment for the Come on By panel */
+.location-panel {
+    background: rgba(245,232,208,.88);
+    background-image: linear-gradient(
+        rgba(245,232,208,.88),
+        rgba(245,232,208,.88)
+    );
+    background-blend-mode: normal;
+    border-color: rgba(143, 16, 32, 0.38);
+    box-shadow:
+        0 3px 12px rgba(47, 27, 18, 0.08),
+        inset 0 0 18px rgba(255, 252, 243, 0.45);
+}
+
+.location-panel::before,
+.location-panel::after {
+    opacity: 0.12;
+}
