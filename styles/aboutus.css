@@ -26,12 +26,12 @@ h2 {
 
 .hero h1 {
     margin: 0 0 20px;
-    color: white;
+    color: #fff0d5;
     font-size: clamp(2.5rem, 8vw, 6rem);
     font-family: "Sancreek", Georgia, serif;
+    -webkit-text-stroke: 1px #a61022;
 }
 
-.hero h1, 
 section h2 {
     font-family: "Smokum", Georgia, serif;
 }
