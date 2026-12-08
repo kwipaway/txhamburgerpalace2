@@ -1,54 +1,94 @@
-<!DOCTYPE html> <!-- THIS IS LIA GALINDOS PART DO NOT TOUCH PLEASE :D-->
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="Houston Tsexas, Restaruant, Burger, Old Fashion, Freshly made, Fast casual, Catering available, Harwin, Ranchester">
-    <meta name="description" content="Welcome to Texas Hamburger Palace, We make old fashion burgers, cooked it the way you like. Everything is freshly made from scratch and fries are cut every day. Thank you for dining with us.">
-    <title>Texas Hamburger Palace Home</title>
+    <meta name="keywords" content="Houston Texas, restaurant, burger, old-fashioned, freshly made, fast casual, catering, Harwin, Ranchester">
+    <meta name="description" content="Welcome to Texas Hamburger Palace. We make old-fashioned burgers, cooked the way you like. Everything is freshly made from scratch, and fries are cut every day.">
+    <title>Home | Texas Hamburger Palace</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sancreek&family=Smokum&display=swap">
     <link rel="stylesheet" href="styles/home.css">
 </head>
+<body>
+    <!-- Restaurant Header and Main Website Navigation -->
     <header class="site-header">
         <div class="header-content">
-        <img class="horizontal-logo" src="Images/header-title-horizontal.png" alt="Texas Hamburger Palace">
+            <img class="horizontal-logo" src="Images/header-title-horizontal.png" alt="Texas Hamburger Palace">
             <div class="western-scene">
-                <img src="Images/header-western-scene.png" alt="western scene depicting a cowboy and a buggy">
+                <img src="Images/header-western-scene.png" alt="Western scene depicting a cowboy and a buggy">
             </div>
-        <nav class="main-nav" aria-label="Main navigation">
-            <ul>
-                    <li><a href="home.html" aria-current="page" >Home</a></li>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="home.html" aria-current="page">Home</a></li>
                     <li><a href="menu.html">Menu</a></li>
                     <li><a href="aboutus.html">About Us</a></li>
                     <li><a href="contactus.html">Contact Us</a></li>
-            </ul>
-        </nav>
+                </ul>
+            </nav>
         </div>
     </header>
-<body>
-    <section>
-    <h1>Texas Hamburger Palace</h1>
-    <p>Welcome to Texas Hamburger Palace home page!</p>
-    <p>We are a family owned and operated business that serves delicious, freshly made burgers and fries.</p>
-    </section>
-    <section>
-        <h1>Location and Hours</h1>
-        <p><strong>Address:</strong> 5757 Ranchester Houston, Texas 77036 Corner of Harwin & Ranchester</p>
-        <p><strong>Hours of Operation:</strong> Monday-Friday: 10:30 a.m. - 5:00 p.m., Saturday: 11:00 a.m. - 4:00 p.m., Sunday: Closed</p>
-    </section>
-    <section>
-        <h1>Freshly made daily</h1>
-        <p>All our burgers are made fresh daily, ensuring the best taste and quality.</p>
-        <img src="Images/20260724_203904718_iOS.png" height="500">
-    </section>
-    <section>
-        <h1>Menu Highlight</h1>
-        <p>Bacon cheeseburger testomial highlighing the value. Reference the review in the onedrive Lul</p>
-    </section>
-</body>
 
-<footer>&copy; 2026 Texas Hamburger Palace.</footer>
-</html>
+    <main>
+        <!-- Home Page Hero -->
+        <section class="home-hero" aria-labelledby="home-title">
+            <div class="hero-title-wrap">
+                <div class="hero-ornament" aria-hidden="true">
+                    <span class="orn-line"></span>
+                    <span class="orn-star">★</span>
+                </div>
+                <h1 id="home-title" class="hero-title">Texas Hamburger Palace</h1>
+                <div class="hero-ornament" aria-hidden="true">
+                    <span class="orn-star">★</span>
+                    <span class="orn-line"></span>
+                </div>
+            </div>
+            <p class="hero-subtitle">Old-fashioned burgers, freshly made every day.</p>
+        </section>
+
+        <div class="home-intro">
+            <p>Welcome to Texas Hamburger Palace! We are a family-owned and operated business serving delicious, freshly made burgers and fries.</p>
+        </div>
+
+        <!-- Location and Hours -->
+        <section class="home-panel" aria-labelledby="location-title">
+            <h2 id="location-title">Location and Hours
+                <span class="section-divider" aria-hidden="true"><span class="diamond">◆</span><span class="star">★</span><span class="diamond">◆</span></span>
+            </h2>
+            <div class="panel-copy">
+                <p><strong>Address:</strong> 5757 Ranchester, Houston, Texas 77036</p>
+                <p>Corner of Harwin and Ranchester</p>
+                <p><strong>Hours of Operation:</strong></p>
+                <ul class="hours-list">
+                    <li><strong>Monday–Friday:</strong> 10:30 a.m. – 5:00 p.m.</li>
+                    <li><strong>Saturday:</strong> 11:00 a.m. – 4:00 p.m.</li>
+                    <li><strong>Sunday:</strong> Closed</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Freshly Made Daily -->
+        <section class="home-panel freshness-panel" aria-labelledby="fresh-title">
+            <h2 id="fresh-title">Freshly Made Daily
+                <span class="section-divider" aria-hidden="true"><span class="diamond">◆</span><span class="star">★</span><span class="diamond">◆</span></span>
+            </h2>
+            <p>All our burgers are made fresh daily, ensuring the best taste and quality.</p>
+            <img class="fresh-food-image" src="Images/20260724_203904718_iOS.png" alt="Freshly prepared food from Texas Hamburger Palace" loading="lazy">
+        </section>
+
+        <!-- Menu Highlight -->
+        <section class="home-panel" aria-labelledby="highlight-title">
+            <h2 id="highlight-title">Menu Highlight
+                <span class="section-divider" aria-hidden="true"><span class="diamond">◆</span><span class="star">★</span><span class="diamond">◆</span></span>
+            </h2>
+            <p>Bacon cheeseburger testimonial highlighting the value. Replace this text with the approved customer review.</p>
+            <p class="panel-link"><a href="menu.html">Explore Our Menu</a></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Texas Hamburger Palace.</p>
+    </footer>
+
 
 <script>
  window.difyChatbotConfig = {
