@@ -1,1843 +1,843 @@
-
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore the Texas Hamburger Palace menu in Houston, Texas, featuring hamburgers, house specialties, salads, side orders, and drinks.">
-    <meta name="keywords" content="Texas Hamburger Palace, Houston, hamburgers, restaurant menu, burgers, sandwiches">
-    <title>Menu | Texas Hamburger Palace</title>
-    <!-- Western Display Fonts -->
-    <link rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Sancreek&family=Smokum&display=swap">
-
-    <link rel="stylesheet" href="styles/menu.css">
-</head>
-
-<body>
-
-    <!-- Menu Navigation Targets -->
-
-    <span id="all-items" class="menu-target"
-        aria-hidden="true"></span>
-
-    <span id="show-burgers" class="menu-target category-filter"
-        aria-hidden="true"></span>
-
-    <span id="show-patty-options" class="menu-target category-filter"
-        aria-hidden="true"></span>
-
-    <span id="show-burger-extras" class="menu-target category-filter"
-        aria-hidden="true"></span>
-
-    <span id="show-house-specialties" class="menu-target category-filter"
-        aria-hidden="true"></span>
-
-    <span id="show-salads" class="menu-target category-filter"
-        aria-hidden="true"></span>
-
-    <span id="show-side-orders" class="menu-target category-filter"
-        aria-hidden="true"></span>
-
-    <span id="show-drinks" class="menu-target category-filter"
-        aria-hidden="true"></span>
-
-    <!-- Personal Menu Navigation Targets -->
-
-    <span id="show-favorites"
-        class="menu-target"
-        aria-hidden="true"></span>
-
-    <span id="show-saved"
-        class="menu-target"
-        aria-hidden="true"></span>
-
-     <!-- Restaurant Header and Main Website Navigation -->
-    <header class="site-header">
-        <div class="header-content">
-            <img class="horizontal-logo"
-                src="Images/header-title-horizontal.png"
-                alt="Texas Hamburger Palace">
-
-            <div class="western-scene">
-                <img src="Images/header-western-scene.png" alt="">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Explore the Texas Hamburger Palace menu in Houston, Texas, featuring hamburgers, house specialties, salads, side orders, and drinks.">
+        <meta name="keywords" content="Texas Hamburger Palace, Houston, hamburgers, restaurant menu, burgers, sandwiches">
+        <title>Menu | Texas Hamburger Palace</title>
+        <!-- Western Display Fonts -->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sancreek&amp;family=Smokum&amp;display=swap">
+        <link rel="stylesheet" href="styles/menu.css">
+    </head>
+    <body>
+        <!-- Menu Navigation Targets -->
+        <span id="all-items" class="menu-target" aria-hidden="true"></span>
+        <span id="show-burgers" class="menu-target category-filter" aria-hidden="true"></span>
+        <span id="show-patty-options" class="menu-target category-filter" aria-hidden="true"></span>
+        <span id="show-burger-extras" class="menu-target category-filter" aria-hidden="true"></span>
+        <span id="show-house-specialties" class="menu-target category-filter" aria-hidden="true"></span>
+        <span id="show-salads" class="menu-target category-filter" aria-hidden="true"></span>
+        <span id="show-side-orders" class="menu-target category-filter" aria-hidden="true"></span>
+        <span id="show-drinks" class="menu-target category-filter" aria-hidden="true"></span>
+        <!-- Personal Menu Navigation Targets -->
+        <span id="show-favorites" class="menu-target" aria-hidden="true"></span>
+        <span id="show-saved" class="menu-target" aria-hidden="true"></span>
+        <!-- Restaurant Header and Main Website Navigation -->
+        <header class="site-header">
+            <div class="header-content">
+                <img class="horizontal-logo" src="Images/header-title-horizontal.png" alt="Texas Hamburger Palace">
+                <div class="western-scene">
+                    <img src="Images/header-western-scene.png" alt="">
+                </div>
+                <nav class="main-nav" aria-label="Main navigation">
+                    <ul>
+                        <li>
+                            <a href="home.html">Home</a>
+                        </li>
+                        <li>
+                            <a href="menu.html" aria-current="page">Menu</a>
+                        </li>
+                        <li>
+                            <a href="aboutus.html">About Us</a>
+                        </li>
+                        <li>
+                            <a href="contactus.html">Contact Us</a>
+                        </li>
+                    </ul>
+                </nav>
             </div>
-
-            <nav class="main-nav" aria-label="Main navigation">
+        </header>
+        <!-- Main Menu Content -->
+        <main>
+            <!-- Ornamented Menu Title -->
+            <div class="menu-hero">
+                <div class="menu-title-wrap">
+                    <div class="menu-ornament" aria-hidden="true">
+                        <span class="orn-line"></span>
+                        <span class="orn-star">★</span>
+                    </div>
+                    <h1 class="menu-page-title">Our Menu</h1>
+                    <div class="menu-ornament" aria-hidden="true">
+                        <span class="orn-star">★</span>
+                        <span class="orn-line"></span>
+                    </div>
+                </div>
+            </div>
+            <!-- Menu Introduction -->
+            <p class="menu-intro">Explore our selection of burgers, house specialties, salads, side orders, and drinks.</p>
+            <!-- Menu Category Navigation -->
+            <nav class="category-nav" aria-label="Menu categories">
                 <ul>
-                    <li><a href="home.html">Home</a></li>
-                    <li><a href="menu.html" aria-current="page">Menu</a></li>
-                    <li><a href="aboutus.html">About Us</a></li>
-                    <li><a href="contactus.html">Contact Us</a></li>
+                    <li>
+                        <a href="#all-items">All Items</a>
+                    </li>
+                    <li>
+                        <a href="#show-burgers">Burgers</a>
+                    </li>
+                    <li>
+                        <a href="#show-patty-options">Patty Options</a>
+                    </li>
+                    <li>
+                        <a href="#show-burger-extras">Burger Extras</a>
+                    </li>
+                    <li>
+                        <a href="#show-house-specialties"><span>House<br>Specialties</span></a>
+                    </li>
+                    <li>
+                        <a href="#show-salads">Salads</a>
+                    </li>
+                    <li>
+                        <a href="#show-side-orders">Side Orders</a>
+                    </li>
+                    <li>
+                        <a href="#show-drinks">Drinks</a>
+                    </li>
                 </ul>
             </nav>
-        </div>
-    </header>
-
-    <!-- Main Menu Content -->
-    <main>
-      
-<!-- Ornamented Menu Title -->
-
-<div class="menu-hero">
-
-    <div class="menu-title-wrap">
-
-        <div class="menu-ornament" aria-hidden="true">
-            <span class="orn-line"></span>
-            <span class="orn-star">★</span>
-        </div>
-
-        <h1 class="menu-page-title">Our Menu</h1>
-
-        <div class="menu-ornament" aria-hidden="true">
-            <span class="orn-star">★</span>
-            <span class="orn-line"></span>
-        </div>
-
-    </div>
-
-</div>
-
-<!-- Menu Introduction -->
-
-<p class="menu-intro">
-    Explore our selection of burgers, house specialties,
-    salads, side orders, and drinks.
-</p>
-
-
-    <!-- Menu Category Navigation -->
-
-    <nav class="category-nav" aria-label="Menu categories">
-
-        <ul>
-            <li><a href="#all-items">All Items</a></li>
-
-            <li><a href="#show-burgers">Burgers</a></li>
-
-            <li><a href="#show-patty-options">Patty Options</a></li>
-
-            <li><a href="#show-burger-extras">Burger Extras</a></li>
-
-            <li><a href="#show-house-specialties"><span>House<br>Specialties</span></a></li>
-
-            <li><a href="#show-salads">Salads</a></li>
-
-            <li><a href="#show-side-orders">Side Orders</a></li>
-
-            <li><a href="#show-drinks">Drinks</a></li>
-        </ul>
-
-    </nav>
-
-
-<!-- ==============================
-     PERSONAL MENU FILTERS
-     ============================== -->
-
-<div id="personal-menu-controls" hidden>
-
-    <nav class="personal-menu-nav"
-        aria-label="Personal menu filters">
-
-        <a href="#show-favorites"
-            class="personal-menu-link">
-
-            <svg viewBox="0 0 24 24"
-                aria-hidden="true">
-
-                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>
-
-            </svg>
-
-            My Favorites
-
-        </a>
-
-        <a href="#show-saved"
-            class="personal-menu-link">
-
-            <svg viewBox="0 0 24 24"
-                aria-hidden="true">
-
-                <path d="M6 3h12v18l-6-4-6 4Z"/>
-
-            </svg>
-
-            Save for Later
-
-        </a>
-
-    </nav>
-
-    <p id="personal-menu-message"
-        role="status"
-        aria-live="polite"></p>
-
-    <p id="personal-menu-return" hidden>
-
-        <a href="#all-items">
-            Return to All Items
-        </a>
-
-    </p>
-
-</div>
-
-
-<!-- Burgers Section -->
-
-<section id="burgers">
-
-    <h2>
-        Burgers
-        <span class="section-divider" aria-hidden="true">
-            <span class="diamond">◆</span>
-            <span class="star">★</span>
-            <span class="diamond">◆</span>
-        </span>
-    </h2>
-
-    <p class="category-description">
-        All burgers include lettuce, tomato, pickles,
-        onion, mustard, and mayonnaise.
-    </p>
-
-    <ul class="food-menu-grid">
-       
-        <!-- Hamburger -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/hamburger.webp"
-                alt="Illustrative hamburger"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Hamburger</p>
-                <p class="food-item-price">$8.25</p>
-            </div>
-
-            <!-- Customer Interaction Buttons -->
-
-            <div class="food-item-actions">
-
-                <button type="button"
-                    class="food-action-button"
-                    data-item="hamburger"
-                    data-action="like"
-                    aria-label="Had it, loved it! Hamburger"
-                    aria-pressed="false"
-                    title="Had it, loved it!">
-
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>
-                    </svg>
-
-                </button>
-
-                <button type="button"
-                    class="food-action-button"
-                    data-item="hamburger"
-                    data-action="bookmark"
-                    aria-label="Want to try Hamburger"
-                    aria-pressed="false"
-                    title="Want to try this">
-
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M6 3h12v18l-6-4-6 4Z"/>
-                    </svg>
-
-                </button>
-
-            </div>
-
-        </li>
-
-        <!-- Cheeseburger -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/cheeseburger.webp"
-                alt="Illustrative cheeseburger"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Cheeseburger</p>
-                <p class="food-item-price">$8.50</p>
-            </div>
-
-        </li>
-
-
-        <!-- Bacon Cheeseburger -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/bacon-cheeseburger.webp"
-                alt="Illustrative bacon cheeseburger"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Bacon Cheeseburger</p>
-                <p class="food-item-price">$9.85</p>
-                <p class="food-item-description">
-                    With bacon and cheese
+            <!-- PERSONAL MENU FILTERS -->
+            <div id="personal-menu-controls" hidden>
+                <nav class="personal-menu-nav" aria-label="Personal menu filters">
+                    <a href="#show-favorites" class="personal-menu-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"></path></svg>My Favorites</a>
+                    <a href="#show-saved" class="personal-menu-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4Z"></path></svg>Save for Later</a>
+                </nav>
+                <p id="personal-menu-message" role="status" aria-live="polite"></p>
+                <p id="personal-menu-return" hidden>
+                    <a href="#all-items">Return to All Items</a>
                 </p>
             </div>
-
-        </li>
-
-
-        <!-- Jalapeno Cheeseburger -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/jalapeno-cheeseburger.webp"
-                alt="Illustrative jalapeño cheeseburger"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Jalapeño Cheeseburger</p>
-                <p class="food-item-price">$9.10</p>
-                <p class="food-item-description">
-                    With jalapeños and cheese
-                </p>
-            </div>
-
-        </li>
-
-
-        <!-- Chili Burger -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/chili-burger.webp"
-                alt="Illustrative chili burger"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Chili Burger</p>
-                <p class="food-item-price">$8.95</p>
-                <p class="food-item-description">
-                    With chili
-                </p>
-            </div>
-
-        </li>
-
-
-        <!-- Swiss Burger -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/swiss-burger.webp"
-                alt="Illustrative Swiss cheese burger"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Swiss Burger</p>
-                <p class="food-item-price">$8.50</p>
-            </div>
-
-        </li>
-
-
-        <!-- Mushroom Swiss Burger -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/mushroom-swiss-burger.webp"
-                alt="Illustrative mushroom Swiss burger"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Mushroom Swiss Burger</p>
-                <p class="food-item-price">$9.50</p>
-                <p class="food-item-description">
-                    With mushrooms and Swiss cheese
-                </p>
-            </div>
-
-        </li>
-
-
-        <!-- Hickory Burger -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/hickory-burger.webp"
-                alt="Illustrative hickory burger"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Hickory Burger</p>
-                <p class="food-item-price">$8.50</p>
-            </div>
-
-        </li>
-
-
-        <!-- California Burger -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/california-burger.webp"
-                alt="Illustrative California burger"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">California Burger</p>
-                <p class="food-item-price">$10.95</p>
-                <p class="food-item-description">
-                    With guacamole, bacon, and cheese
-                </p>
-            </div>
-
-        </li>
-
-
-        <!-- John's Own Burger -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/johns-own-burger.webp"
-                alt="Illustrative double-patty John's Own Burger"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">John's Own Burger</p>
-                <p class="food-item-price">$10.95</p>
-                <p class="food-item-description">
-                    Double meat with cheese and grilled onions
-                </p>
-            </div>
-
-        </li>
-
-
-        <!-- Blackened Burger -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/blackened-burger.webp"
-                alt="Illustrative blackened burger"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Blackened Burger</p>
-                <p class="food-item-price">$8.50</p>
-            </div>
-
-        </li>
-
-    </ul>
-
-    <p class="food-image-note">
-        Food imagery is AI-generated for illustrative purposes.
-        Actual ingredients and presentation may vary.
-    </p>
-
-</section>
-
-
-
-<!-- Patty Options Section -->
-
-<section id="patty-options">
-
-    <h2>
-    Patty Options
-    <span class="section-divider" aria-hidden="true">
-        <span class="diamond">◆</span>
-        <span class="star">★</span>
-        <span class="diamond">◆</span>
-    </span>
-    </h2>
-
-    <table class="menu-table">
-        <caption>Burger patty options and prices</caption>
-
-        <thead>
-            <tr>
-                <th scope="col">Patty Option</th>
-                <th scope="col">Price</th>
-            </tr>
-        </thead>
-
-        <tbody>
-            <tr>
-                <th scope="row">Extra Patty</th>
-                <td>$2.75</td>
-            </tr>
-            <tr>
-                <th scope="row">Buffalo Patty</th>
-                <td>$5.25</td>
-            </tr>
-            <tr>
-                <th scope="row">Turkey Patty</th>
-                <td>$4.00</td>
-            </tr>
-            <tr>
-                <th scope="row">Chicken Patty</th>
-                <td>$4.00</td>
-            </tr>
-        </tbody>
-    </table>
-
-</section>
-
-
-<!-- Extras for Burgers Section -->
-
-<section id="burger-extras">
-
-    <h2>
-    Extras for Burgers
-    <span class="section-divider" aria-hidden="true">
-        <span class="diamond">◆</span>
-        <span class="star">★</span>
-        <span class="diamond">◆</span>
-    </span>
-    </h2>
-
-    <table class="menu-table">
-        <caption>Additional burger toppings and prices</caption>
-
-        <thead>
-            <tr>
-                <th scope="col">Extra</th>
-                <th scope="col">Price</th>
-            </tr>
-        </thead>
-
-        <tbody>
-            <tr>
-                <th scope="row">Bacon</th>
-                <td>$2.50</td>
-            </tr>
-            <tr>
-                <th scope="row">Grilled Onions</th>
-                <td>$0.75</td>
-            </tr>
-            <tr>
-                <th scope="row">Cheese</th>
-                <td>$0.95</td>
-            </tr>
-            <tr>
-                <th scope="row">Jalapeño Slices</th>
-                <td>$0.75</td>
-            </tr>
-            <tr>
-                <th scope="row">Hickory Sauce</th>
-                <td>$0.55</td>
-            </tr>
-            <tr>
-                <th scope="row">Ranch</th>
-                <td>$0.50</td>
-            </tr>
-            <tr>
-                <th scope="row">Sautéed Mushrooms</th>
-                <td>$0.95</td>
-            </tr>
-            <tr>
-                <th scope="row">Chili</th>
-                <td>$1.95</td>
-            </tr>
-            <tr>
-                <th scope="row">Guacamole</th>
-                <td>$1.75</td>
-            </tr>
-            <tr>
-                <th scope="row">Chips</th>
-                <td>$1.50</td>
-            </tr>
-            <tr>
-                <th scope="row">Fried Egg</th>
-                <td>$1.50</td>
-            </tr>
-        </tbody>
-    </table>
-
-</section>
-
-
-<!-- House Specialties Section -->
-
-<section id="house-specialties">
-
-    <h2>
-        House Specialties
-        <span class="section-divider" aria-hidden="true">
-            <span class="diamond">◆</span>
-            <span class="star">★</span>
-            <span class="diamond">◆</span>
-        </span>
-    </h2>
-
-    <ul class="food-menu-grid">
-
-
-        <!-- Grilled Cheese -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/grilled-cheese.webp"
-                alt="Illustrative grilled cheese sandwich"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Grilled Cheese</p>
-                <p class="food-item-price">$4.25</p>
-            </div>
-
-        </li>
-
-
-        <!-- BLT -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/BLT.webp"
-                alt="Illustrative bacon, lettuce, and tomato sandwich"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">BLT</p>
-                <p class="food-item-price">$7.25</p>
-            </div>
-
-        </li>
-
-
-        <!-- Chili Bowl -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/chili-bowl.webp"
-                alt="Illustrative bowl of chili"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Chili Bowl</p>
-                <p class="food-item-price">$6.25</p>
-            </div>
-
-        </li>
-
-
-        <!-- Grilled Chicken Sandwich -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/grilled-chicken-sandwich.webp"
-                alt="Illustrative grilled chicken sandwich"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Grilled Chicken Sandwich</p>
-                <p class="food-item-price">$10.65</p>
-                <p class="food-item-description">
-                    With sautéed mushrooms
-                </p>
-            </div>
-
-        </li>
-
-
-        <!-- Grilled Ham and Cheese -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/grilled-ham-and-cheese.webp"
-                alt="Illustrative grilled ham and cheese sandwich"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Grilled Ham and Cheese</p>
-                <p class="food-item-price">$9.95</p>
-                <p class="food-item-description">
-                    Served with fries
-                </p>
-            </div>
-
-        </li>
-
-
-        <!-- Philadelphia Cheese Steak -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/philly-cheesesteak.webp"
-                alt="Illustrative Philadelphia cheese steak"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Philadelphia Cheese Steak</p>
-                <p class="food-item-price">$11.95</p>
-                <p class="food-item-description">
-                    Served with fries
-                </p>
-            </div>
-
-        </li>
-
-
-        <!-- Philadelphia Cheese Chicken -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/philly-cheese-chicken.webp"
-                alt="Illustrative Philadelphia cheese chicken sandwich"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Philadelphia Cheese Chicken</p>
-                <p class="food-item-price">$11.95</p>
-                <p class="food-item-description">
-                    Served with fries
-                </p>
-            </div>
-
-        </li>
-
-
-        <!-- Fried Chicken Strips -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/chicken-strips.webp"
-                alt="Illustrative fried chicken strips with onion rings"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Fried Chicken Strips</p>
-                <p class="food-item-price">$11.25</p>
-                <p class="food-item-description">
-                    Served with onion rings
-                </p>
-            </div>
-
-        </li>
-
-
-        <!-- Blackened Fish -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/blackened-fish-with-onion-rings.webp"
-                alt="Illustrative blackened fish with onion rings"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Blackened Fish</p>
-                <p class="food-item-price">$12.75</p>
-                <p class="food-item-description">
-                    Served with onion rings
-                </p>
-            </div>
-
-        </li>
-
-
-        <!-- Blackened Chicken -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/blackened-chicken.webp"
-                alt="Illustrative blackened chicken with fries"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Blackened Chicken</p>
-                <p class="food-item-price">$12.65</p>
-                <p class="food-item-description">
-                    Served with fries
-                </p>
-            </div>
-
-        </li>
-
-
-        <!-- Soy Protein Burger -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/soy-protein-burger.webp"
-                alt="Illustrative soy protein burger with onion rings"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Soy Protein Burger</p>
-                <p class="food-item-price">$11.75</p>
-                <p class="food-item-description">
-                    Served with onion rings
-                </p>
-            </div>
-
-        </li>
-
-
-        <!-- Texas Buffalo Cheeseburger -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/buffalo-cheeseburger.webp"
-                alt="Illustrative buffalo cheeseburger with fries"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Texas Buffalo Cheeseburger</p>
-                <p class="food-item-price">$13.65</p>
-                <p class="food-item-description">
-                    Served with fries
-                </p>
-            </div>
-
-        </li>
-
-
-        <!-- Turkey Burger with Cheese -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/turkey-burger.webp"
-                alt="Illustrative turkey burger with cheese and fries"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Turkey Burger with Cheese</p>
-                <p class="food-item-price">$12.25</p>
-                <p class="food-item-description">
-                    Served with fries
-                </p>
-            </div>
-
-        </li>
-
-
-    </ul>
-
-    <p class="food-image-note">
-        Food imagery is AI-generated for illustrative purposes.
-        Actual ingredients and presentation may vary.
-    </p>
-
-</section>
-
-
-
-<!-- Salads Section -->
-
-<section id="salads">
-
-    <h2>
-        Salads
-        <span class="section-divider" aria-hidden="true">
-            <span class="diamond">◆</span>
-            <span class="star">★</span>
-            <span class="diamond">◆</span>
-        </span>
-    </h2>
-
-    <ul class="food-menu-grid">
-
-
-        <!-- Super Salad with Ham and Bacon -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/super-salad-with-ham-and-bacon.webp"
-                alt="Illustrative salad with ham and bacon"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">
-                    Super Salad with Ham and Bacon
-                </p>
-                <p class="food-item-price">$10.45</p>
-            </div>
-
-        </li>
-
-
-        <!-- Grilled Chicken Salad -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/grilled-chicken-salad.webp"
-                alt="Illustrative grilled chicken salad"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">
-                    Grilled Chicken Salad
-                </p>
-                <p class="food-item-price">$10.95</p>
-            </div>
-
-        </li>
-
-
-        <!-- Fried Chicken Salad -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/fried-chicken-salad.webp"
-                alt="Illustrative fried chicken salad"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">
-                    Fried Chicken Salad
-                </p>
-                <p class="food-item-price">$10.95</p>
-            </div>
-
-        </li>
-
-
-    </ul>
-
-
-    <!-- House Dressings -->
-
-    <div class="house-dressings">
-
-        <h3>House Dressings</h3>
-
-        <ul>
-            <li>Ranch</li>
-            <li>Italian</li>
-            <li>Honey Mustard</li>
-            <li>Blue Cheese</li>
-        </ul>
-
-    </div>
-
-
-    <p class="food-image-note">
-        Food imagery is AI-generated for illustrative purposes.
-        Actual ingredients and presentation may vary.
-    </p>
-
-</section>
-
-<!-- Side Orders Section -->
-
-<section id="side-orders">
-
-    <h2>
-        Side Orders
-        <span class="section-divider" aria-hidden="true">
-            <span class="diamond">◆</span>
-            <span class="star">★</span>
-            <span class="diamond">◆</span>
-        </span>
-    </h2>
-
-    <ul class="food-menu-grid">
-
-
-        <!-- Fresh Cut Fries -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/fresh-cut-fries.webp"
-                alt="Illustrative fresh cut fries"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Fresh Cut Fries</p>
-                <p class="food-item-price">$3.20</p>
-            </div>
-
-        </li>
-
-
-        <!-- Spicy Fries -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/spicy-fries.webp"
-                alt="Illustrative spicy seasoned fries"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Spicy Fries</p>
-                <p class="food-item-price">$4.50</p>
-            </div>
-
-        </li>
-
-
-        <!-- Chili Fries -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/chili-fries.webp"
-                alt="Illustrative fries topped with chili"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Chili Fries</p>
-                <p class="food-item-price">$4.70</p>
-            </div>
-
-        </li>
-
-
-        <!-- Fried Mushrooms -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/fried-mushrooms.webp"
-                alt="Illustrative golden fried mushrooms"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Fried Mushrooms</p>
-                <p class="food-item-price">$5.50</p>
-            </div>
-
-        </li>
-
-
-        <!-- Fried Cheese Sticks -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/fried-cheesesticks.webp"
-                alt="Illustrative breaded fried cheese sticks"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Fried Cheese Sticks</p>
-                <p class="food-item-price">$5.50</p>
-            </div>
-
-        </li>
-
-
-        <!-- Fried Zucchinis -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/fried-zucchini.webp"
-                alt="Illustrative breaded fried zucchini slices"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Fried Zucchinis</p>
-                <p class="food-item-price">$5.00</p>
-            </div>
-
-        </li>
-
-
-        <!-- Onion Rings -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/onion-rings.webp"
-                alt="Illustrative golden fried onion rings"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Onion Rings</p>
-                <p class="food-item-price">$4.50</p>
-            </div>
-
-        </li>
-
-
-        <!-- Stuffed Jalapenos -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/stuffed-jalapenos.webp"
-                alt="Illustrative fried stuffed jalapeños"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Stuffed Jalapeños</p>
-                <p class="food-item-price">$5.20</p>
-            </div>
-
-        </li>
-
-
-        <!-- Sweet Potato Fries -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/sweet-potato-fries.webp"
-                alt="Illustrative sweet potato fries"
-                loading="lazy">
-
-            <div class="food-item-details">
-                <p class="food-item-name">Sweet Potato Fries</p>
-                <p class="food-item-price">$5.00</p>
-            </div>
-
-        </li>
-
-
-    </ul>
-
-    <p class="food-image-note">
-        Food imagery is AI-generated for illustrative purposes.
-        Actual ingredients and presentation may vary.
-    </p>
-
-</section>
-
-
-
-<!-- Drinks Section -->
-
-<section id="drinks">
-
-    <h2>
-        Drinks
-        <span class="section-divider" aria-hidden="true">
-            <span class="diamond">◆</span>
-            <span class="star">★</span>
-            <span class="diamond">◆</span>
-        </span>
-    </h2>
-
-
-    <ul class="food-menu-grid">
-
-
-        <!-- Regular Drink -->
-
-        <li class="food-menu-item">
-
-            <img src="Images/fountain-drinks.webp"
-                alt="Illustrative assortment of fountain beverages"
-                loading="lazy">
-
-            <div class="food-item-details">
-
-                <p class="food-item-name">
-                    Regular Drink
-                </p>
-
-                <p class="food-item-price">
-                    $3.00
-                </p>
-
-            </div>
-
-        </li>
-
-
-    </ul>
-
-
-    <!-- Available Beverages -->
-
-    <div class="house-dressings">
-
-        <h3>Available Beverages</h3>
-
-        <ul>
-            <li>Tea</li>
-            <li>Pepsi</li>
-            <li>Dr. Pepper</li>
-            <li>Mountain Dew</li>
-            <li>Root Beer</li>
-            <li>Strawberry</li>
-            <li>Diet Pepsi</li>
-        </ul>
-
-    </div>
-
-
-    <p class="food-image-note">
-        Beverage imagery is AI-generated for
-        illustrative purposes.
-        Actual presentation may vary.
-    </p>
-
-</section>
-
-
-<!-- Return to Complete Menu -->
-
-<p class="menu-return">
-    <a href="#all-items">Return to All Menu Items</a>
-</p>
-
-<!-- To-Go Orders Section -->
-
-<section id="to-go-orders">
-
-    <h2>
-        To-Go Orders
-        <span class="section-divider" aria-hidden="true">
-            <span class="diamond">◆</span>
-            <span class="star">★</span>
-            <span class="diamond">◆</span>
-        </span>
-    </h2>
-
-    <div class="to-go-content">
-
-        <p class="to-go-lead">
-            Good Eatin’ To Go!
-        </p>
-
-        <p class="to-go-text">
-            Call us to place your to-go order.
-        </p>
-
-        <a href="tel:+17139815151" class="to-go-phone-button">
-            (713) 981-5151
-        </a>
-
-        <div class="to-go-info-grid">
-
-            <div class="to-go-info-card">
-                <h3>We Cater Events!</h3>
-                <p>
-                    Ask us about catering for gatherings,
-                    celebrations, and special occasions.
-                </p>
-            </div>
-
-            <div class="to-go-info-card">
-                <h3>Fresh, Quality, Value</h3>
-                <p>
-                    Delicious food made with care,
-                    whether you dine in or take it to go.
-                </p>
-            </div>
-
-        </div>
-
-        <p class="to-go-thank-you">
-            Thank you for dining with us!
-        </p>
-
-    </div>
-
-</section>
-
-    </main>
-
-    <!-- Restaurant Footer -->
-    <footer>
-        <p>&copy; 2026 Texas Hamburger Palace</p>
-    </footer>
-
-   
-        <!-- Food Item Interaction Functionality -->
-
-        <script>
-
-            // Define the customer interaction buttons.
-
-            const foodActions = [
-
-                {
-                    action: "like",
-                    label: "Now That's Good Eatin'!",
-                    path: "M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
-                },
-
-                {
-                    action: "bookmark",
-                    label: "Gotta Try This!",
-                    path: "M6 3h12v18l-6-4-6 4Z"
-                }
-
-            ];
-
-
-            // Automatically add buttons to every food item.
-
-            document.querySelectorAll(".food-menu-item")
-                .forEach(function (item) {
-
-                    const nameElement =
-                        item.querySelector(".food-item-name");
-
-                    if (!nameElement) {
-                        return;
-                    }
-
-                    const itemName =
-                        nameElement.textContent.trim();
-
-                    const itemID =
-                        itemName.toLowerCase().replace(/\s+/g, "-");
-
-
-                    // Create or reuse the button container.
-
-                    let actions =
-                        item.querySelector(".food-item-actions");
-
-                    if (!actions) {
-
-                        actions = document.createElement("div");
-
-                        actions.className = "food-item-actions";
-
-                        item.appendChild(actions);
-
-                    }
-
-                    // Prevent duplicate buttons.
-
-                    actions.replaceChildren();
-
-
-                    foodActions.forEach(function (action) {
-
-                        const button =
-                            document.createElement("button");
-
-                        button.type = "button";
-
-                        button.className = "food-action-button";
-
-                        button.dataset.item = itemID;
-
-                        button.dataset.action = action.action;
-
-                        button.title = action.label;
-
-                        button.setAttribute(
-                            "aria-label",
-                            action.label + " " + itemName
-                        );
-
-                        button.setAttribute(
-                            "aria-pressed",
-                            "false"
-                        );
-
-
-                        // Create the button icon.
-
-                        button.innerHTML =
-                            '<svg viewBox="0 0 24 24" aria-hidden="true">' +
-                            '<path d="' + action.path + '"/>' +
-                            '</svg>';
-
-
-                        // Create a unique local storage key.
-
-                        const storageKey =
-                            "thp-" + itemID + "-" + action.action;
-
-
-                        // Restore previous selections.
-
-                        try {
-
-                            if (localStorage.getItem(storageKey) === "true") {
-
-                                button.setAttribute(
-                                    "aria-pressed",
-                                    "true"
-                                );
-
-                            }
-
-                        } catch (error) {
-                            // Continue if storage is unavailable.
-                        }
-
-
-                        // Toggle the selected button.
-
-                        button.addEventListener("click", function () {
-
-                            const selected =
-                                button.getAttribute("aria-pressed") === "true";
-
-                            button.setAttribute(
-                                "aria-pressed",
-                                String(!selected)
-                            );
-
-                            try {
-
-                                localStorage.setItem(
-                                    storageKey,
-                                    String(!selected)
-                                );
-
-                            } catch (error) {
-                                // Continue if storage is unavailable.
-                            }
-
-                        });
-
-
-                        actions.appendChild(button);
-
-                    });
-
-                });
-
-        </script>
-
-        <!-- ==============================
-            FOOD IMAGE LIGHTBOX
-            ============================== -->
-
-        <dialog id="food-image-dialog"
-            aria-labelledby="lightbox-name">
-
+            <!-- Burgers Section -->
+            <section id="burgers">
+                <h2>
+                    Burgers
+                    <span class="section-divider" aria-hidden="true"><span class="diamond">◆</span><span class="star">★</span><span class="diamond">◆</span></span>
+                </h2>
+                <p class="category-description">All burgers include lettuce, tomato, pickles, onion, mustard, and mayonnaise.</p>
+                <ul class="food-menu-grid">
+                    <!-- Hamburger -->
+                    <li class="food-menu-item">
+                        <img src="Images/hamburger.webp" alt="Illustrative hamburger" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Hamburger</p>
+                            <p class="food-item-price">$8.25</p>
+                        </div>
+                    </li>
+                    <!-- Cheeseburger -->
+                    <li class="food-menu-item">
+                        <img src="Images/cheeseburger.webp" alt="Illustrative cheeseburger" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Cheeseburger</p>
+                            <p class="food-item-price">$8.50</p>
+                        </div>
+                    </li>
+                    <!-- Bacon Cheeseburger -->
+                    <li class="food-menu-item">
+                        <img src="Images/bacon-cheeseburger.webp" alt="Illustrative bacon cheeseburger" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Bacon Cheeseburger</p>
+                            <p class="food-item-price">$9.85</p>
+                            <p class="food-item-description">With bacon and cheese</p>
+                        </div>
+                    </li>
+                    <!-- Jalapeno Cheeseburger -->
+                    <li class="food-menu-item">
+                        <img src="Images/jalapeno-cheeseburger.webp" alt="Illustrative jalapeño cheeseburger" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Jalapeño Cheeseburger</p>
+                            <p class="food-item-price">$9.10</p>
+                            <p class="food-item-description">With jalapeños and cheese</p>
+                        </div>
+                    </li>
+                    <!-- Chili Burger -->
+                    <li class="food-menu-item">
+                        <img src="Images/chili-burger.webp" alt="Illustrative chili burger" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Chili Burger</p>
+                            <p class="food-item-price">$8.95</p>
+                            <p class="food-item-description">With chili</p>
+                        </div>
+                    </li>
+                    <!-- Swiss Burger -->
+                    <li class="food-menu-item">
+                        <img src="Images/swiss-burger.webp" alt="Illustrative Swiss cheese burger" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Swiss Burger</p>
+                            <p class="food-item-price">$8.50</p>
+                        </div>
+                    </li>
+                    <!-- Mushroom Swiss Burger -->
+                    <li class="food-menu-item">
+                        <img src="Images/mushroom-swiss-burger.webp" alt="Illustrative mushroom Swiss burger" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Mushroom Swiss Burger</p>
+                            <p class="food-item-price">$9.50</p>
+                            <p class="food-item-description">With mushrooms and Swiss cheese</p>
+                        </div>
+                    </li>
+                    <!-- Hickory Burger -->
+                    <li class="food-menu-item">
+                        <img src="Images/hickory-burger.webp" alt="Illustrative hickory burger" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Hickory Burger</p>
+                            <p class="food-item-price">$8.50</p>
+                        </div>
+                    </li>
+                    <!-- California Burger -->
+                    <li class="food-menu-item">
+                        <img src="Images/california-burger.webp" alt="Illustrative California burger" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">California Burger</p>
+                            <p class="food-item-price">$10.95</p>
+                            <p class="food-item-description">With guacamole, bacon, and cheese</p>
+                        </div>
+                    </li>
+                    <!-- John's Own Burger -->
+                    <li class="food-menu-item">
+                        <img src="Images/johns-own-burger.webp" alt="Illustrative double-patty John&#x27;s Own Burger" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">John's Own Burger</p>
+                            <p class="food-item-price">$10.95</p>
+                            <p class="food-item-description">Double meat with cheese and grilled onions</p>
+                        </div>
+                    </li>
+                    <!-- Blackened Burger -->
+                    <li class="food-menu-item">
+                        <img src="Images/blackened-burger.webp" alt="Illustrative blackened burger" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Blackened Burger</p>
+                            <p class="food-item-price">$8.50</p>
+                        </div>
+                    </li>
+                </ul>
+                <p class="food-image-note">Food imagery is AI-generated for illustrative purposes. Actual ingredients and presentation may vary.</p>
+            </section>
+            <!-- Patty Options Section -->
+            <section id="patty-options">
+                <h2>
+                    Patty Options
+                    <span class="section-divider" aria-hidden="true"><span class="diamond">◆</span><span class="star">★</span><span class="diamond">◆</span></span>
+                </h2>
+                <table class="menu-table">
+                    <caption>Burger patty options and prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Patty Option</th>
+                            <th scope="col">Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Extra Patty</th>
+                            <td>$2.75</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Buffalo Patty</th>
+                            <td>$5.25</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Turkey Patty</th>
+                            <td>$4.00</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Chicken Patty</th>
+                            <td>$4.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <!-- Extras for Burgers Section -->
+            <section id="burger-extras">
+                <h2>
+                    Extras for Burgers
+                    <span class="section-divider" aria-hidden="true"><span class="diamond">◆</span><span class="star">★</span><span class="diamond">◆</span></span>
+                </h2>
+                <table class="menu-table">
+                    <caption>Additional burger toppings and prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Extra</th>
+                            <th scope="col">Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Bacon</th>
+                            <td>$2.50</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Grilled Onions</th>
+                            <td>$0.75</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Cheese</th>
+                            <td>$0.95</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Jalapeño Slices</th>
+                            <td>$0.75</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Hickory Sauce</th>
+                            <td>$0.55</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ranch</th>
+                            <td>$0.50</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Sautéed Mushrooms</th>
+                            <td>$0.95</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Chili</th>
+                            <td>$1.95</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Guacamole</th>
+                            <td>$1.75</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Chips</th>
+                            <td>$1.50</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Fried Egg</th>
+                            <td>$1.50</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <!-- House Specialties Section -->
+            <section id="house-specialties">
+                <h2>
+                    House Specialties
+                    <span class="section-divider" aria-hidden="true"><span class="diamond">◆</span><span class="star">★</span><span class="diamond">◆</span></span>
+                </h2>
+                <ul class="food-menu-grid">
+                    <!-- Grilled Cheese -->
+                    <li class="food-menu-item">
+                        <img src="Images/grilled-cheese.webp" alt="Illustrative grilled cheese sandwich" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Grilled Cheese</p>
+                            <p class="food-item-price">$4.25</p>
+                        </div>
+                    </li>
+                    <!-- BLT -->
+                    <li class="food-menu-item">
+                        <img src="Images/BLT.webp" alt="Illustrative bacon, lettuce, and tomato sandwich" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">BLT</p>
+                            <p class="food-item-price">$7.25</p>
+                        </div>
+                    </li>
+                    <!-- Chili Bowl -->
+                    <li class="food-menu-item">
+                        <img src="Images/chili-bowl.webp" alt="Illustrative bowl of chili" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Chili Bowl</p>
+                            <p class="food-item-price">$6.25</p>
+                        </div>
+                    </li>
+                    <!-- Grilled Chicken Sandwich -->
+                    <li class="food-menu-item">
+                        <img src="Images/grilled-chicken-sandwich.webp" alt="Illustrative grilled chicken sandwich" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Grilled Chicken Sandwich</p>
+                            <p class="food-item-price">$10.65</p>
+                            <p class="food-item-description">With sautéed mushrooms</p>
+                        </div>
+                    </li>
+                    <!-- Grilled Ham and Cheese -->
+                    <li class="food-menu-item">
+                        <img src="Images/grilled-ham-and-cheese.webp" alt="Illustrative grilled ham and cheese sandwich" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Grilled Ham and Cheese</p>
+                            <p class="food-item-price">$9.95</p>
+                            <p class="food-item-description">Served with fries</p>
+                        </div>
+                    </li>
+                    <!-- Philadelphia Cheese Steak -->
+                    <li class="food-menu-item">
+                        <img src="Images/philly-cheesesteak.webp" alt="Illustrative Philadelphia cheese steak" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Philadelphia Cheese Steak</p>
+                            <p class="food-item-price">$11.95</p>
+                            <p class="food-item-description">Served with fries</p>
+                        </div>
+                    </li>
+                    <!-- Philadelphia Cheese Chicken -->
+                    <li class="food-menu-item">
+                        <img src="Images/philly-cheese-chicken.webp" alt="Illustrative Philadelphia cheese chicken sandwich" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Philadelphia Cheese Chicken</p>
+                            <p class="food-item-price">$11.95</p>
+                            <p class="food-item-description">Served with fries</p>
+                        </div>
+                    </li>
+                    <!-- Fried Chicken Strips -->
+                    <li class="food-menu-item">
+                        <img src="Images/chicken-strips.webp" alt="Illustrative fried chicken strips with onion rings" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Fried Chicken Strips</p>
+                            <p class="food-item-price">$11.25</p>
+                            <p class="food-item-description">Served with onion rings</p>
+                        </div>
+                    </li>
+                    <!-- Blackened Fish -->
+                    <li class="food-menu-item">
+                        <img src="Images/blackened-fish-with-onion-rings.webp" alt="Illustrative blackened fish with onion rings" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Blackened Fish</p>
+                            <p class="food-item-price">$12.75</p>
+                            <p class="food-item-description">Served with onion rings</p>
+                        </div>
+                    </li>
+                    <!-- Blackened Chicken -->
+                    <li class="food-menu-item">
+                        <img src="Images/blackened-chicken.webp" alt="Illustrative blackened chicken with fries" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Blackened Chicken</p>
+                            <p class="food-item-price">$12.65</p>
+                            <p class="food-item-description">Served with fries</p>
+                        </div>
+                    </li>
+                    <!-- Soy Protein Burger -->
+                    <li class="food-menu-item">
+                        <img src="Images/soy-protein-burger.webp" alt="Illustrative soy protein burger with onion rings" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Soy Protein Burger</p>
+                            <p class="food-item-price">$11.75</p>
+                            <p class="food-item-description">Served with onion rings</p>
+                        </div>
+                    </li>
+                    <!-- Texas Buffalo Cheeseburger -->
+                    <li class="food-menu-item">
+                        <img src="Images/buffalo-cheeseburger.webp" alt="Illustrative buffalo cheeseburger with fries" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Texas Buffalo Cheeseburger</p>
+                            <p class="food-item-price">$13.65</p>
+                            <p class="food-item-description">Served with fries</p>
+                        </div>
+                    </li>
+                    <!-- Turkey Burger with Cheese -->
+                    <li class="food-menu-item">
+                        <img src="Images/turkey-burger.webp" alt="Illustrative turkey burger with cheese and fries" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Turkey Burger with Cheese</p>
+                            <p class="food-item-price">$12.25</p>
+                            <p class="food-item-description">Served with fries</p>
+                        </div>
+                    </li>
+                </ul>
+                <p class="food-image-note">Food imagery is AI-generated for illustrative purposes. Actual ingredients and presentation may vary.</p>
+            </section>
+            <!-- Salads Section -->
+            <section id="salads">
+                <h2>
+                    Salads
+                    <span class="section-divider" aria-hidden="true"><span class="diamond">◆</span><span class="star">★</span><span class="diamond">◆</span></span>
+                </h2>
+                <ul class="food-menu-grid">
+                    <!-- Super Salad with Ham and Bacon -->
+                    <li class="food-menu-item">
+                        <img src="Images/super-salad-with-ham-and-bacon.webp" alt="Illustrative salad with ham and bacon" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Super Salad with Ham and Bacon</p>
+                            <p class="food-item-price">$10.45</p>
+                        </div>
+                    </li>
+                    <!-- Grilled Chicken Salad -->
+                    <li class="food-menu-item">
+                        <img src="Images/grilled-chicken-salad.webp" alt="Illustrative grilled chicken salad" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Grilled Chicken Salad</p>
+                            <p class="food-item-price">$10.95</p>
+                        </div>
+                    </li>
+                    <!-- Fried Chicken Salad -->
+                    <li class="food-menu-item">
+                        <img src="Images/fried-chicken-salad.webp" alt="Illustrative fried chicken salad" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Fried Chicken Salad</p>
+                            <p class="food-item-price">$10.95</p>
+                        </div>
+                    </li>
+                </ul>
+                <!-- House Dressings -->
+                <div class="house-dressings">
+                    <h3>House Dressings</h3>
+                    <ul>
+                        <li>Ranch</li>
+                        <li>Italian</li>
+                        <li>Honey Mustard</li>
+                        <li>Blue Cheese</li>
+                    </ul>
+                </div>
+                <p class="food-image-note">Food imagery is AI-generated for illustrative purposes. Actual ingredients and presentation may vary.</p>
+            </section>
+            <!-- Side Orders Section -->
+            <section id="side-orders">
+                <h2>
+                    Side Orders
+                    <span class="section-divider" aria-hidden="true"><span class="diamond">◆</span><span class="star">★</span><span class="diamond">◆</span></span>
+                </h2>
+                <ul class="food-menu-grid">
+                    <!-- Fresh Cut Fries -->
+                    <li class="food-menu-item">
+                        <img src="Images/fresh-cut-fries.webp" alt="Illustrative fresh cut fries" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Fresh Cut Fries</p>
+                            <p class="food-item-price">$3.20</p>
+                        </div>
+                    </li>
+                    <!-- Spicy Fries -->
+                    <li class="food-menu-item">
+                        <img src="Images/spicy-fries.webp" alt="Illustrative spicy seasoned fries" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Spicy Fries</p>
+                            <p class="food-item-price">$4.50</p>
+                        </div>
+                    </li>
+                    <!-- Chili Fries -->
+                    <li class="food-menu-item">
+                        <img src="Images/chili-fries.webp" alt="Illustrative fries topped with chili" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Chili Fries</p>
+                            <p class="food-item-price">$4.70</p>
+                        </div>
+                    </li>
+                    <!-- Fried Mushrooms -->
+                    <li class="food-menu-item">
+                        <img src="Images/fried-mushrooms.webp" alt="Illustrative golden fried mushrooms" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Fried Mushrooms</p>
+                            <p class="food-item-price">$5.50</p>
+                        </div>
+                    </li>
+                    <!-- Fried Cheese Sticks -->
+                    <li class="food-menu-item">
+                        <img src="Images/fried-cheesesticks.webp" alt="Illustrative breaded fried cheese sticks" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Fried Cheese Sticks</p>
+                            <p class="food-item-price">$5.50</p>
+                        </div>
+                    </li>
+                    <!-- Fried Zucchinis -->
+                    <li class="food-menu-item">
+                        <img src="Images/fried-zucchini.webp" alt="Illustrative breaded fried zucchini slices" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Fried Zucchinis</p>
+                            <p class="food-item-price">$5.00</p>
+                        </div>
+                    </li>
+                    <!-- Onion Rings -->
+                    <li class="food-menu-item">
+                        <img src="Images/onion-rings.webp" alt="Illustrative golden fried onion rings" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Onion Rings</p>
+                            <p class="food-item-price">$4.50</p>
+                        </div>
+                    </li>
+                    <!-- Stuffed Jalapenos -->
+                    <li class="food-menu-item">
+                        <img src="Images/stuffed-jalapenos.webp" alt="Illustrative fried stuffed jalapeños" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Stuffed Jalapeños</p>
+                            <p class="food-item-price">$5.20</p>
+                        </div>
+                    </li>
+                    <!-- Sweet Potato Fries -->
+                    <li class="food-menu-item">
+                        <img src="Images/sweet-potato-fries.webp" alt="Illustrative sweet potato fries" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Sweet Potato Fries</p>
+                            <p class="food-item-price">$5.00</p>
+                        </div>
+                    </li>
+                </ul>
+                <p class="food-image-note">Food imagery is AI-generated for illustrative purposes. Actual ingredients and presentation may vary.</p>
+            </section>
+            <!-- Drinks Section -->
+            <section id="drinks">
+                <h2>
+                    Drinks
+                    <span class="section-divider" aria-hidden="true"><span class="diamond">◆</span><span class="star">★</span><span class="diamond">◆</span></span>
+                </h2>
+                <ul class="food-menu-grid">
+                    <!-- Regular Drink -->
+                    <li class="food-menu-item">
+                        <img src="Images/fountain-drinks.webp" alt="Illustrative assortment of fountain beverages" loading="lazy">
+                        <div class="food-item-details">
+                            <p class="food-item-name">Regular Drink</p>
+                            <p class="food-item-price">$3.00</p>
+                        </div>
+                    </li>
+                </ul>
+                <!-- Available Beverages -->
+                <div class="house-dressings">
+                    <h3>Available Beverages</h3>
+                    <ul>
+                        <li>Tea</li>
+                        <li>Pepsi</li>
+                        <li>Dr. Pepper</li>
+                        <li>Mountain Dew</li>
+                        <li>Root Beer</li>
+                        <li>Strawberry</li>
+                        <li>Diet Pepsi</li>
+                    </ul>
+                </div>
+                <p class="food-image-note">Beverage imagery is AI-generated for illustrative purposes. Actual presentation may vary.</p>
+            </section>
+            <!-- Return to Complete Menu -->
+            <p class="menu-return">
+                <a href="#all-items">Return to All Menu Items</a>
+            </p>
+            <!-- To-Go Orders Section -->
+            <section id="to-go-orders">
+                <h2>
+                    To-Go Orders
+                    <span class="section-divider" aria-hidden="true"><span class="diamond">◆</span><span class="star">★</span><span class="diamond">◆</span></span>
+                </h2>
+                <div class="to-go-content">
+                    <p class="to-go-lead">Good Eatin’ To Go!</p>
+                    <p class="to-go-text">Call us to place your to-go order.</p>
+                    <a href="tel:+17139815151" class="to-go-phone-button">(713) 981-5151</a>
+                    <div class="to-go-info-grid">
+                        <div class="to-go-info-card">
+                            <h3>We Cater Events!</h3>
+                            <p>Ask us about catering for gatherings, celebrations, and special occasions.</p>
+                        </div>
+                        <div class="to-go-info-card">
+                            <h3>Fresh, Quality, Value</h3>
+                            <p>Delicious food made with care, whether you dine in or take it to go.</p>
+                        </div>
+                    </div>
+                    <p class="to-go-thank-you">Thank you for dining with us!</p>
+                </div>
+            </section>
+        </main>
+        <!-- Restaurant Footer -->
+        <footer>
+            <p>© 2026 Texas Hamburger Palace</p>
+        </footer>
+        <!-- FOOD IMAGE LIGHTBOX -->
+        <dialog id="food-image-dialog" aria-labelledby="lightbox-name">
             <div class="food-lightbox-content">
-
                 <div class="food-lightbox-header">
-
                     <div>
                         <h2 id="lightbox-name"></h2>
-
                         <p id="lightbox-price"></p>
-                        
                         <p id="lightbox-description" hidden></p>
-
                         <p id="lightbox-category-description" hidden></p>
                     </div>
-
-                    <button type="button"
-                        id="lightbox-close"
-                        class="food-action-button"
-                        aria-label="Close enlarged food image"
-                        title="Close">
-
-                        &times;
-
-                    </button>
-
+                    <button type="button" id="lightbox-close" class="food-action-button" aria-label="Close enlarged food image" title="Close">×</button>
                 </div>
-
-                <img id="lightbox-image"
-                    src="Images/hamburger.webp"
-                    alt="">
-
-                <p class="food-lightbox-note">
-                    AI-generated imagery for illustrative purposes.
-                    Actual presentation may vary.
-                </p>
-
+                <img id="lightbox-image" src="Images/hamburger.webp" alt="">
+                <p class="food-lightbox-note">AI-generated imagery for illustrative purposes. Actual presentation may vary.</p>
             </div>
-
         </dialog>
-
-        <!-- Food Image Lightbox Functionality -->
-
         <script>
-
             (function () {
+                // Reuse the same controls and storage keys for every menu item.
+                const items = document.querySelectorAll('.food-menu-item');
+                const sections = document.querySelectorAll('main > section');
+                const categoryLinks = document.querySelectorAll('.category-nav a');
+                const filterLinks = document.querySelectorAll('.personal-menu-link');
+                const controls = document.getElementById('personal-menu-controls');
+                const message = document.getElementById('personal-menu-message');
+                const returnLink = document.getElementById('personal-menu-return');
 
-                const dialog =
-                    document.getElementById("food-image-dialog");
-
-                const enlargedImage =
-                    document.getElementById("lightbox-image");
-
-                const lightboxName =
-                    document.getElementById("lightbox-name");
-
-                const lightboxPrice =
-                    document.getElementById("lightbox-price");
-
-                const lightboxDescription =
-                    document.getElementById("lightbox-description");
-
-                const lightboxCategoryDescription =
-                    document.getElementById("lightbox-category-description");
-
-                const closeButton =
-                    document.getElementById("lightbox-close");
-
-
-                // Make every food photograph clickable.
-
-                document.querySelectorAll(".food-menu-item")
-                    .forEach(function (item) {
-
-                        const image =
-                            item.querySelector("img");
-
-                        const name =
-                            item.querySelector(".food-item-name");
-
-                        const price =
-                            item.querySelector(".food-item-price");
-
-
-                        if (!image || !name) {
-                            return;
-                        }
-
-
-                        // Prevent duplicate image buttons.
-
-                        if (image.closest(".food-image-trigger")) {
-                            return;
-                        }
-
-
-                        // Create an accessible image button.
-
-                        const imageButton =
-                            document.createElement("button");
-
-                        imageButton.type = "button";
-
-                        imageButton.className =
-                            "food-image-trigger";
-
-                        imageButton.title =
-                            "Take a closer look!";
-
-                        imageButton.setAttribute(
-                            "aria-label",
-                            "Enlarge image of " + name.textContent.trim()
-                        );
-
-
-                        // Place the existing image inside the button.
-
-                        image.before(imageButton);
-
-                        imageButton.appendChild(image);
-
-
-                        // Open the lightbox.
-
-                        imageButton.addEventListener("click", function () {
-
-                            enlargedImage.src =
-                                image.currentSrc || image.src;
-
-                            enlargedImage.alt =
-                                image.alt;
-
-                            lightboxName.textContent =
-                                name.textContent.trim();
-
-                            
-                            lightboxPrice.textContent =
-                                price ? price.textContent.trim() : "";
-
-
-                            // Retrieve the individual food description.
-
-                            const description =
-                                item.querySelector(".food-item-description");
-
-                            lightboxDescription.textContent =
-                                description ? description.textContent.trim() : "";
-
-                            lightboxDescription.hidden =
-                                !lightboxDescription.textContent;
-
-
-                            // Retrieve the general category description.
-
-                            const category = item.closest("section");
-
-                            const categoryDescription =
-                                category
-                                    ? category.querySelector(".category-description")
-                                    : null;
-
-                            lightboxCategoryDescription.textContent =
-                                categoryDescription
-                                    ? categoryDescription.textContent.trim()
-                                    : "";
-
-                            lightboxCategoryDescription.hidden =
-                                !lightboxCategoryDescription.textContent;
-
-
-                            // Open the image lightbox.
-
-                            dialog.showModal();
-
-                        });
-
-                    });
-
-
-                // Close using the X button.
-
-                closeButton.addEventListener("click", function () {
-
-                    dialog.close();
-
-                });
-
-
-                // Close when clicking outside the lightbox.
-
-                dialog.addEventListener("click", function (event) {
-
-                    if (event.target === dialog) {
-
-                        dialog.close();
-
+                const foodActions = [
+                    {
+                        action: 'like',
+                        label: "Now That's Good Eatin'!",
+                        path: 'M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z'
+                    },
+                    {
+                        action: 'bookmark',
+                        label: 'Gotta Try This!',
+                        path: 'M6 3h12v18l-6-4-6 4Z'
                     }
+                ];
 
-                });
+                function addFoodActions(item) {
+                    const name = item.querySelector('.food-item-name');
+                    if (!name) return;
 
-            })();
+                    const itemName = name.textContent.trim();
+                    const itemID = itemName.toLowerCase().replace(/\s+/g, '-');
+                    let actions = item.querySelector('.food-item-actions');
 
-        </script>
-
-        <!-- Personal Menu Filtering Functionality -->
-
-        <script>
-
-            (function () {
-
-                const controls =
-                    document.getElementById("personal-menu-controls");
-
-                const message =
-                    document.getElementById("personal-menu-message");
-
-                const returnLink =
-                    document.getElementById("personal-menu-return");
-
-                const filterLinks =
-                    document.querySelectorAll(".personal-menu-link");
-
-
-                // Update the personal menu filter.
-
-                function updatePersonalMenu() {
-
-                    const hash = window.location.hash;
-
-                    // Highlight the currently selected menu category.
-
-                    const categoryLinks =
-                        document.querySelectorAll(".category-nav a");
-
-                    const personalFilterActive =
-                        hash === "#show-favorites" ||
-                        hash === "#show-saved";
-
-                    const matchingCategory = Array.from(categoryLinks)
-                        .some(function (link) {
-
-                            return link.getAttribute("href") === hash;
-
-                        });
-
-                    categoryLinks.forEach(function (link) {
-
-                        const target = link.getAttribute("href");
-
-                        const isCurrent =
-                            !personalFilterActive &&
-                            (
-                                target === hash ||
-                                (!matchingCategory && target === "#all-items")
-                            );
-
-                        if (isCurrent) {
-
-                            link.setAttribute("aria-current", "true");
-
-                        } else {
-
-                            link.removeAttribute("aria-current");
-
-                        }
-
-                    });
-
-                    let activeAction = null;
-
-                    if (hash === "#show-favorites") {
-
-                        activeAction = "like";
-
-                    } else if (hash === "#show-saved") {
-
-                        activeAction = "bookmark";
-
+                    if (!actions) {
+                        actions = document.createElement('div');
+                        actions.className = 'food-item-actions';
+                        item.appendChild(actions);
                     }
+                    actions.replaceChildren();
 
+                    foodActions.forEach(function (action) {
+                        const button = document.createElement('button');
+                        const storageKey = 'thp-' + itemID + '-' + action.action;
 
-                    // Update the appearance of the filter buttons.
+                        button.type = 'button';
+                        button.className = 'food-action-button';
+                        button.dataset.item = itemID;
+                        button.dataset.action = action.action;
+                        button.title = action.label;
+                        button.setAttribute('aria-label', action.label + ' ' + itemName);
+                        button.setAttribute('aria-pressed', 'false');
+                        button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+                            '<path d="' + action.path + '"/></svg>';
 
-                    filterLinks.forEach(function (link) {
-
-                        if (link.getAttribute("href") === hash) {
-
-                            link.setAttribute("aria-current", "true");
-
-                        } else {
-
-                            link.removeAttribute("aria-current");
-
-                        }
-
-                    });
-
-
-                    let matchingItems = 0;
-
-
-                    // Review every individual food item.
-
-                    document.querySelectorAll(".food-menu-item")
-                        .forEach(function (item) {
-
-                            const selectedButton =
-                                activeAction
-                                    ? item.querySelector(
-                                        '.food-action-button[data-action="' +
-                                        activeAction + '"]'
-                                    )
-                                    : null;
-
-                            const matches =
-                                !activeAction ||
-                                (
-                                    selectedButton &&
-                                    selectedButton.getAttribute(
-                                        "aria-pressed"
-                                    ) === "true"
-                                );
-
-                            item.classList.toggle(
-                                "personal-menu-hidden",
-                                !matches
-                            );
-
-                            if (matches && activeAction) {
-
-                                matchingItems++;
-
+                        // A blocked storage API must not disable the menu controls.
+                        try {
+                            if (localStorage.getItem(storageKey) === 'true') {
+                                button.setAttribute('aria-pressed', 'true');
                             }
+                        } catch (error) {
+                            // Continue without persistent storage.
+                        }
 
-                        });
-
-
-                    // Hide categories without matching food items.
-
-                    document.querySelectorAll("main > section")
-                        .forEach(function (section) {
-
-                            // Keep To-Go Orders available.
-
-                            if (section.id === "to-go-orders") {
-                                return;
+                        button.addEventListener('click', function () {
+                            const selected = button.getAttribute('aria-pressed') === 'true';
+                            button.setAttribute('aria-pressed', String(!selected));
+                            try {
+                                localStorage.setItem(storageKey, String(!selected));
+                            } catch (error) {
+                                // The current selection still works without storage.
                             }
-
-                            const visibleItem =
-                                section.querySelector(
-                                    ".food-menu-item:not(.personal-menu-hidden)"
-                                );
-
-                            section.classList.toggle(
-                                "personal-menu-hidden",
-                                Boolean(activeAction && !visibleItem)
-                            );
-
                         });
-
-
-                    // Show a message for the active filter.
-
-                    returnLink.hidden = !activeAction;
-
-                    if (activeAction === "like") {
-
-                        message.textContent =
-                            matchingItems === 0
-                                ? "No favorites yet! Tap a heart on any food item to add it here."
-                                : "Your favorite menu items (" +
-                                    matchingItems + ")";
-
-                    } else if (activeAction === "bookmark") {
-
-                        message.textContent =
-                            matchingItems === 0
-                                ? "Nothing saved yet! Bookmark something you've gotta try."
-                                : "Your saved menu items (" +
-                                    matchingItems + ")";
-
-                    } else {
-
-                        message.textContent = "";
-
-                    }
-
+                        actions.appendChild(button);
+                    });
                 }
 
+                // Food image lightbox: copy existing menu content, not a separate data set.
+                const dialog = document.getElementById('food-image-dialog');
+                const enlargedImage = document.getElementById('lightbox-image');
+                const lightboxName = document.getElementById('lightbox-name');
+                const lightboxPrice = document.getElementById('lightbox-price');
+                const lightboxDescription = document.getElementById('lightbox-description');
+                const lightboxCategoryDescription = document.getElementById('lightbox-category-description');
+                const closeButton = document.getElementById('lightbox-close');
 
-                // Update when a different menu category is selected.
+                function setDescription(target, source) {
+                    target.textContent = source ? source.textContent.trim() : '';
+                    target.hidden = !target.textContent;
+                }
 
-                window.addEventListener(
-                    "hashchange",
-                    updatePersonalMenu
-                );
+                function addImageTrigger(item) {
+                    const image = item.querySelector('img');
+                    const name = item.querySelector('.food-item-name');
+                    const price = item.querySelector('.food-item-price');
+                    if (!image || !name || image.closest('.food-image-trigger')) return;
 
+                    const imageButton = document.createElement('button');
+                    imageButton.type = 'button';
+                    imageButton.className = 'food-image-trigger';
+                    imageButton.title = 'Take a closer look!';
+                    imageButton.setAttribute('aria-label', 'Enlarge image of ' + name.textContent.trim());
+                    image.before(imageButton);
+                    imageButton.appendChild(image);
 
-                // Update when a heart or bookmark is clicked.
+                    imageButton.addEventListener('click', function () {
+                        enlargedImage.src = image.currentSrc || image.src;
+                        enlargedImage.alt = image.alt;
+                        lightboxName.textContent = name.textContent.trim();
+                        lightboxPrice.textContent = price ? price.textContent.trim() : '';
+                        setDescription(lightboxDescription, item.querySelector('.food-item-description'));
+                        const category = item.closest('section');
+                        setDescription(lightboxCategoryDescription,
+                            category ? category.querySelector('.category-description') : null);
+                        dialog.showModal();
+                    });
+                }
 
-                document.addEventListener("click", function (event) {
-
-                    const button =
-                        event.target.closest(
-                            ".food-menu-item .food-action-button"
-                        );
-
-                    if (button) {
-
-                        const item =
-                            button.closest(".food-menu-item");
-
-                        updatePersonalMenu();
-
-                        // Restore focus if the item was filtered out.
-
-                        if (item.classList.contains("personal-menu-hidden")) {
-
-                            const activeLink =
-                                controls.querySelector(
-                                    '[aria-current="true"]'
-                                );
-
-                            if (activeLink) {
-                                activeLink.focus();
-                            }
-
-                        }
-
-                    }
-
+                closeButton.addEventListener('click', function () {
+                    dialog.close();
+                });
+                dialog.addEventListener('click', function (event) {
+                    if (event.target === dialog) dialog.close();
                 });
 
+                // Synchronize the selected navigation and personal filters with the URL hash.
+                function setCurrent(link, isCurrent) {
+                    if (isCurrent) {
+                        link.setAttribute('aria-current', 'true');
+                    } else {
+                        link.removeAttribute('aria-current');
+                    }
+                }
 
-                // Initialize the personal menu filters.
+                function updatePersonalMenu() {
+                    const hash = window.location.hash;
+                    let activeAction = null;
+                    if (hash === '#show-favorites') activeAction = 'like';
+                    if (hash === '#show-saved') activeAction = 'bookmark';
 
+                    const matchingCategory = Array.from(categoryLinks).some(function (link) {
+                        return link.getAttribute('href') === hash;
+                    });
+                    categoryLinks.forEach(function (link) {
+                        const target = link.getAttribute('href');
+                        setCurrent(link, !activeAction &&
+                            (target === hash || (!matchingCategory && target === '#all-items')));
+                    });
+                    filterLinks.forEach(function (link) {
+                        setCurrent(link, link.getAttribute('href') === hash);
+                    });
+
+                    let matchingItems = 0;
+                    items.forEach(function (item) {
+                        const selectedButton = activeAction
+                            ? item.querySelector('.food-action-button[data-action="' + activeAction + '"]')
+                            : null;
+                        const matches = !activeAction ||
+                            (selectedButton && selectedButton.getAttribute('aria-pressed') === 'true');
+                        item.classList.toggle('personal-menu-hidden', !matches);
+                        if (matches && activeAction) matchingItems++;
+                    });
+
+                    sections.forEach(function (section) {
+                        // Keep ordering information available even when a filter is empty.
+                        if (section.id === 'to-go-orders') return;
+                        const visibleItem = section.querySelector('.food-menu-item:not(.personal-menu-hidden)');
+                        section.classList.toggle('personal-menu-hidden', Boolean(activeAction && !visibleItem));
+                    });
+
+                    returnLink.hidden = !activeAction;
+                    if (activeAction === 'like') {
+                        message.textContent = matchingItems === 0
+                            ? 'No favorites yet! Tap a heart on any food item to add it here.'
+                            : 'Your favorite menu items (' + matchingItems + ')';
+                    } else if (activeAction === 'bookmark') {
+                        message.textContent = matchingItems === 0
+                            ? "Nothing saved yet! Bookmark something you've gotta try."
+                            : 'Your saved menu items (' + matchingItems + ')';
+                    } else {
+                        message.textContent = '';
+                    }
+                }
+
+                window.addEventListener('hashchange', updatePersonalMenu);
+                document.addEventListener('click', function (event) {
+                    const button = event.target.closest('.food-menu-item .food-action-button');
+                    if (!button) return;
+                    const item = button.closest('.food-menu-item');
+                    updatePersonalMenu();
+
+                    // Restore keyboard focus when an unselected item disappears.
+                    if (item.classList.contains('personal-menu-hidden')) {
+                        const activeLink = controls.querySelector('[aria-current="true"]');
+                        if (activeLink) activeLink.focus();
+                    }
+                });
+
+                // Initialize once, after the HTML and dialog are available.
+                items.forEach(addFoodActions);
+                items.forEach(addImageTrigger);
                 updatePersonalMenu();
-
                 controls.hidden = false;
-
             })();
-
         </script>
-
-</body>
+    </body>
 </html>
-
