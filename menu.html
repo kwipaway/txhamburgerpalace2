@@ -1404,6 +1404,10 @@
                         <h2 id="lightbox-name"></h2>
 
                         <p id="lightbox-price"></p>
+                        
+                        <p id="lightbox-description" hidden></p>
+
+                        <p id="lightbox-category-description" hidden></p>
                     </div>
 
                     <button type="button"
@@ -1448,6 +1452,12 @@
 
                 const lightboxPrice =
                     document.getElementById("lightbox-price");
+
+                const lightboxDescription =
+                    document.getElementById("lightbox-description");
+
+                const lightboxCategoryDescription =
+                    document.getElementById("lightbox-category-description");
 
                 const closeButton =
                     document.getElementById("lightbox-close");
@@ -1519,8 +1529,42 @@
                             lightboxName.textContent =
                                 name.textContent.trim();
 
+                            
                             lightboxPrice.textContent =
                                 price ? price.textContent.trim() : "";
+
+
+                            // Retrieve the individual food description.
+
+                            const description =
+                                item.querySelector(".food-item-description");
+
+                            lightboxDescription.textContent =
+                                description ? description.textContent.trim() : "";
+
+                            lightboxDescription.hidden =
+                                !lightboxDescription.textContent;
+
+
+                            // Retrieve the general category description.
+
+                            const category = item.closest("section");
+
+                            const categoryDescription =
+                                category
+                                    ? category.querySelector(".category-description")
+                                    : null;
+
+                            lightboxCategoryDescription.textContent =
+                                categoryDescription
+                                    ? categoryDescription.textContent.trim()
+                                    : "";
+
+                            lightboxCategoryDescription.hidden =
+                                !lightboxCategoryDescription.textContent;
+
+
+                            // Open the image lightbox.
 
                             dialog.showModal();
 

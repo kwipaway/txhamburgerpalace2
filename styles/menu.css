@@ -2628,3 +2628,42 @@ body:has(> #show-saved:target) .menu-return {
         0 0 5px #ff6a00,
         0 0 10px #ef3000;
 }
+
+
+/* ==============================
+   LIGHTBOX FOOD DESCRIPTIONS
+   ============================== */
+
+#lightbox-description {
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+
+    color: #4a2a1b;
+
+    margin: 10px 0 0;
+}
+
+
+/* General Category Information */
+
+#lightbox-category-description {
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.875rem;
+    line-height: 1.5;
+
+    color: #6b5140;
+
+    margin: 8px 0 0;
+}
+
+
+/* Hide Empty Descriptions */
+
+#lightbox-description[hidden],
+#lightbox-category-description[hidden] {
+
+    display: none;
+}
