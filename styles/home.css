@@ -883,10 +883,10 @@ html {
 
 /* Softer parchment treatment for the Come on By panel */
 .location-panel {
-    background-color: #f6efdf;
+    background: rgba(245,232,208,.88);
     background-image: linear-gradient(
-        rgba(250, 246, 235, 0.94),
-        rgba(250, 246, 235, 0.94)
+        rgba(245,232,208,.88),
+        rgba(245,232,208,.88)
     );
     background-blend-mode: normal;
     border-color: rgba(143, 16, 32, 0.38);
