@@ -2218,3 +2218,56 @@ body:has(> #show-saved:target) .menu-return {
     display: none;
 
 }
+
+
+/* ==============================
+   DRINKS SECTION LAYOUT
+   ============================== */
+
+
+/* Center the Single Drink Item */
+
+#drinks .food-menu-grid {
+
+    grid-template-columns: minmax(0, 1fr);
+
+    max-width: 720px;
+
+    margin: 0 auto;
+}
+
+
+/* Remove the Central Column Divider */
+
+#drinks .food-menu-grid::before {
+
+    display: none;
+}
+
+
+/* Remove the Redundant Item Divider */
+
+#drinks .food-menu-item {
+
+    border-bottom: none;
+}
+
+
+/* Available Beverage Spacing */
+
+#drinks .house-dressings {
+
+    margin-top: 20px;
+}
+
+
+/* Responsive Drinks Layout */
+
+@media screen and (max-width: 600px) {
+
+    #drinks .food-menu-grid {
+
+        max-width: 100%;
+    }
+
+}
