@@ -437,7 +437,7 @@ main .category-nav li {
 /* Category Button Ember Effect */
 
 .category-nav li a:hover,
-.category-nav li a:focus {
+.category-nav li a:focus-visible {
     background-color: transparent;
     background-image:
         url("../Images/western-plaque-v2-ember.svg");
@@ -2597,4 +2597,34 @@ body:has(> #show-saved:target) .menu-return {
 
     color: #fff0c9;
     text-decoration: none;
+}
+
+/* ==============================
+   SELECTED MENU CATEGORY
+   ============================== */
+
+.category-nav li a[aria-current="true"] {
+
+    background-color: transparent;
+
+    background-image:
+        url("../Images/western-plaque-v2-ember.svg");
+
+    color: #fff0c9;
+
+    text-shadow:
+        0 0 2px #ffbd55,
+        0 0 4px #ff6a00;
+}
+
+
+/* Stronger Ember Effect on Hover */
+
+.category-nav li a[aria-current="true"]:hover,
+.category-nav li a[aria-current="true"]:focus-visible {
+
+    text-shadow:
+        0 0 2px #ffbd55,
+        0 0 5px #ff6a00,
+        0 0 10px #ef3000;
 }

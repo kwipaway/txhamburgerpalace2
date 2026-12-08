@@ -1579,6 +1579,45 @@
 
                     const hash = window.location.hash;
 
+                    // Highlight the currently selected menu category.
+
+                    const categoryLinks =
+                        document.querySelectorAll(".category-nav a");
+
+                    const personalFilterActive =
+                        hash === "#show-favorites" ||
+                        hash === "#show-saved";
+
+                    const matchingCategory = Array.from(categoryLinks)
+                        .some(function (link) {
+
+                            return link.getAttribute("href") === hash;
+
+                        });
+
+                    categoryLinks.forEach(function (link) {
+
+                        const target = link.getAttribute("href");
+
+                        const isCurrent =
+                            !personalFilterActive &&
+                            (
+                                target === hash ||
+                                (!matchingCategory && target === "#all-items")
+                            );
+
+                        if (isCurrent) {
+
+                            link.setAttribute("aria-current", "true");
+
+                        } else {
+
+                            link.removeAttribute("aria-current");
+
+                        }
+
+                    });
+
                     let activeAction = null;
 
                     if (hash === "#show-favorites") {
