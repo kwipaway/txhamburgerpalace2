@@ -2577,3 +2577,24 @@ body:has(> #show-saved:target) .menu-return {
     }
 
 }
+
+/* ==============================
+   TO-GO PHONE BUTTON COLOR FIX
+   ============================== */
+
+#to-go-orders a.to-go-phone-button,
+#to-go-orders a.to-go-phone-button:visited {
+
+    color: #fff8eb;
+    text-decoration: none;
+}
+
+
+/* Hover and Keyboard Focus */
+
+#to-go-orders a.to-go-phone-button:hover,
+#to-go-orders a.to-go-phone-button:focus-visible {
+
+    color: #fff0c9;
+    text-decoration: none;
+}
